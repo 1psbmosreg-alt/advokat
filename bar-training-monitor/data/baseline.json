@@ -1,63 +1,63 @@
 {
- "updated_at": "2026-11-27",
+ "updated_at": "2026-12-04",
  "fx": {
-  "date": "2026-11-27",
+  "date": "2026-12-04",
   "source": "https://www.cbr.ru/scripts/XML_daily.asp",
   "rates": {
-   "AUD": 54.5648,
-   "AZN": 48.3097,
-   "DZD": 0.599386,
-   "GBP": 107.2736,
-   "AMD": 0.227952,
-   "BHD": 218.3744,
-   "BYN": 27.3199,
-   "BOB": 6.92466,
-   "BRL": 13.9619,
-   "HUF": 0.242232,
-   "VND": 0.003199,
-   "HKD": 10.4767,
-   "GEL": 31.6858,
-   "DKK": 12.0152,
-   "AED": 22.3626,
-   "USD": 82.1265,
-   "EUR": 89.8053,
-   "EGP": 1.5015,
-   "INR": 0.888047,
-   "IDR": 0.004487,
-   "IRR": 4.2e-05,
-   "KZT": 0.179093,
-   "CAD": 57.7583,
-   "QAR": 22.5622,
-   "KGS": 0.939125,
-   "CNY": 12.3184,
-   "CUP": 3.42194,
-   "MDL": 4.46935,
-   "MNT": 0.022758,
-   "NGN": 0.058988,
-   "NZD": 45.0957,
-   "NOK": 8.33247,
-   "OMR": 213.593,
-   "PLN": 20.1118,
-   "SAR": 21.9004,
-   "RON": 16.87,
-   "XDR": 110.1924,
-   "SGD": 63.659,
-   "TJS": 8.87135,
-   "THB": 2.41449,
-   "BDT": 0.656852,
-   "TRY": 1.6231,
-   "TMT": 23.4647,
-   "UZS": 0.006851,
-   "UAH": 1.81407,
-   "CZK": 3.67802,
-   "SEK": 7.99086,
-   "CHF": 98.5321,
-   "ETB": 0.510781,
-   "RSD": 0.765325,
-   "ZAR": 4.68376,
-   "KRW": 0.061111,
-   "JPY": 0.51587,
-   "MMK": 0.039108
+   "AUD": 54.8388,
+   "AZN": 48.7282,
+   "DZD": 0.6001639999999999,
+   "GBP": 107.9048,
+   "AMD": 0.230086,
+   "BHD": 220.2662,
+   "BYN": 27.3131,
+   "BOB": 6.885949999999999,
+   "BRL": 14.8166,
+   "HUF": 0.243055,
+   "VND": 0.0032232700000000003,
+   "HKD": 10.5728,
+   "GEL": 31.9776,
+   "DKK": 12.0332,
+   "AED": 22.5563,
+   "USD": 82.838,
+   "EUR": 89.9289,
+   "EGP": 1.53627,
+   "INR": 0.8920269999999999,
+   "IDR": 0.0045013300000000004,
+   "IRR": 4.19562e-05,
+   "KZT": 0.182266,
+   "CAD": 58.1932,
+   "QAR": 22.7577,
+   "KGS": 0.947266,
+   "CNY": 12.4213,
+   "CUP": 3.45158,
+   "MDL": 4.47108,
+   "MNT": 0.0229239,
+   "NGN": 0.059938899999999996,
+   "NZD": 44.9106,
+   "NOK": 8.41713,
+   "OMR": 215.4434,
+   "PLN": 20.2034,
+   "SAR": 22.0901,
+   "RON": 16.7936,
+   "XDR": 110.8455,
+   "SGD": 63.9626,
+   "TJS": 8.88115,
+   "THB": 2.4383500000000002,
+   "BDT": 0.659029,
+   "TRY": 1.63024,
+   "TMT": 23.668,
+   "UZS": 0.00687682,
+   "UAH": 1.83214,
+   "CZK": 3.69813,
+   "SEK": 8.00934,
+   "CHF": 97.6288,
+   "ETB": 0.51307,
+   "RSD": 0.7618630000000001,
+   "ZAR": 4.75919,
+   "KRW": 0.0624674,
+   "JPY": 0.515162,
+   "MMK": 0.0394467
   }
  },
  "jurisdictions": {
@@ -415,9 +415,9 @@
    "jurisdiction": "RU",
    "jurisdiction_name_ru": "Россия",
    "profession_title_original": "адвокат",
-   "admission_path_ru": "Высшее юридическое образование по аккредитованной программе (с 01.07.2024 — определённые виды образования по 84-ФЗ) или учёная степень по юридической специальности. Затем стаж по юридической специальности не менее 2 лет (в т.ч. работа помощником адвоката) либо стажировка в адвокатском образовании от 1 до 2 лет. Затем заявление в квалификационную комиссию палаты субъекта по месту регистрации и квалификационный экзамен (компьютерное тестирование и устное собеседование) по Положению, утверждённому приказом Минюста России от 09.10.2024 № 297; решение — в течение 3 месяцев, затем присяга.",
-   "total_min_duration_ru": "не менее 1 года стажировки (ст. 28) либо 2 лет юридического стажа (ст. 9) после диплома, плюс до 3 месяцев на решение квалкомиссии (ст. 12)",
-   "regulator_original": "Федеральная палата адвокатов Российской Федерации; квалификационные комиссии адвокатских палат субъектов РФ",
+   "admission_path_ru": "Высшее юридическое образование по аккредитованной программе → стаж по юридической специальности не менее 2 лет (в т. ч. помощником адвоката) либо стажировка в адвокатском образовании от 1 до 2 лет → квалификационный экзамен в квалкомиссии палаты субъекта (тестирование и устное собеседование) → присяга, вступление в палату и обязательные отчисления за первый месяц членства",
+   "total_min_duration_ru": "не менее 1 года (стажировка) или 2 лет стажа после получения высшего юридического образования, плюс срок подготовки к сессии квалкомиссии",
+   "regulator_original": "Федеральная палата адвокатов Российской Федерации; адвокатские палаты субъектов РФ; Министерство юстиции Российской Федерации",
    "source_url": "https://fparf.ru/education/learning/",
    "zone": "RU"
   },
@@ -495,7 +495,7 @@
    "jurisdiction": "US-IL",
    "jurisdiction_name_ru": "Иллинойс",
    "profession_title_original": "attorney",
-   "admission_path_ru": "JD → character & fitness → MPRE → UBE; новый экзамен (NextGen) с 2028 года.",
+   "admission_path_ru": "JD → character & fitness → MPRE → UBE; с февраля 2028 года — NextGen UBE (проходной балл 620); перенесённые баллы NextGen принимаются с июля 2026 года.",
    "total_min_duration_ru": null,
    "regulator_original": "Illinois Board of Admissions to the Bar",
    "source_url": "https://www.ilbaradmissions.org/appinfo.action?id=1",
@@ -735,12 +735,12 @@
     {
      "start": "2026-12-07",
      "application_deadline": null,
-     "note_ru": "Census 2027-01-18, окончание 2027-05-07; форматы: National Online; VIC Blended. На 27.11.2026 оба потока помечены «Closing Soon»; срок подачи заявлений не указан; оплата (без FEE-HELP) — за две недели до начала."
+     "note_ru": "Census 2027-01-18, окончание 2027-05-07. На 04.12.2026 потоки декабря 2026 г. на странице дат курса больше не показаны (на 27.11.2026 были помечены «Closing Soon») — набор, по-видимому, закрыт; срок подачи заявлений не указан."
     },
     {
      "start": "2027-01-25",
      "application_deadline": null,
-     "note_ru": "Census 2027-02-22, окончание 2027-06-11; форматы: National Online; VIC Onsite; VIC Blended. Срок подачи заявлений не указан; оплата (без FEE-HELP) — за две недели до начала."
+     "note_ru": "Census 2027-02-22, окончание 2027-06-11; форматы: National Online; VIC Onsite; VIC Blended. На 04.12.2026 все три варианта помечены «Filling Fast». Срок подачи заявлений не указан; оплата (без FEE-HELP) — за две недели до начала."
     },
     {
      "start": "2027-02-15",
@@ -760,7 +760,7 @@
     {
      "start": "2027-08-02",
      "application_deadline": null,
-     "note_ru": "Census 2027-08-30, окончание 2027-12-17; форматы: VIC Blended; National Online; VIC Onsite. Срок подачи заявлений не указан; оплата (без FEE-HELP) — за две недели до начала."
+     "note_ru": "Census 2027-08-30, окончание 2027-12-17; форматы: VIC Online (ссылка на запись указывает Blended — на странице противоречие), National Online, VIC Onsite. Срок подачи заявлений не указан; оплата (без FEE-HELP) — за две недели до начала."
     },
     {
      "start": "2027-09-20",
@@ -816,7 +816,7 @@
    ],
    "verification": "первоисточник",
    "unverified_fields": [],
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-04",
    "zone": "CL"
   },
   "AU-NSW-COLLAW-PLT": {
@@ -838,12 +838,12 @@
     {
      "start": "2026-12-07",
      "application_deadline": "2026-11-30",
-     "note_ru": "Сидней/NSW, Blended (онлайн с очными днями), окончание 2027-04-09; несколько групп (коды NP2702X_*) с разными днями очных занятий. Ранее, 30.11.2026, начинается ещё один поток (NP2702Y_1)."
+     "note_ru": "Сидней/NSW, Blended (онлайн с очными днями, обязательная очная неделя + 10 семинаров по будням), окончание 2027-04-09; группы NP2702X_W2/M2/F2/TU2 (18 недель) и NP2702X_TH2 (16 недель). Приём закрыт 30.11.2026 (перепроверено 04.12.2026)."
     },
     {
      "start": "2027-01-11",
      "application_deadline": "2027-01-04",
-     "note_ru": "Сидней/NSW, Blended, окончание 2027-04-23; группы NP2703X_*. Каталог показывает 10 из 45 потоков NSW, потоки февраля — марта 2027 г. не просмотрены. Итоговые оценки вуза нужны к census date."
+     "note_ru": "Сидней/NSW, Blended, окончание 2027-04-23, 15 недель; группы NP2703X_TU/TH/F/M/W, приём до 04.01.2027. Каталог показывает 10 из 44 потоков NSW (на 27.11.2026 — 45); потоки февраля — марта 2027 г. не просмотрены."
     }
    ],
    "exam_dates": [],
@@ -876,7 +876,7 @@
    ],
    "verification": "первоисточник",
    "unverified_fields": [],
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-04",
    "zone": "CL"
   },
   "AU-VIC-VLAB-SLT": {
@@ -1068,7 +1068,7 @@
      "date": "2027-01-12",
      "date_end": null,
      "booking_deadline": null,
-     "note_ru": "Cycle 2, экзамен Barrister; запрос особых условий — не позднее чем за 30 дней; перенос возможен до начала аттестации"
+     "note_ru": "Cycle 2, экзамен Barrister (в ближайшие 60 дней); запрос особых условий — не позднее чем за 30 дней до аттестации; перенос (deferral) возможен до начала аттестации, отложившие автоматически записываются на следующий цикл"
     },
     {
      "date": "2027-01-19",
@@ -1086,7 +1086,7 @@
      "date": "2027-02-02",
      "date_end": null,
      "booking_deadline": null,
-     "note_ru": "Cycle 2, Writing"
+     "note_ru": "Cycle 2, Writing (в ближайшие 60 дней)"
     },
     {
      "date": "2027-02-09",
@@ -1111,12 +1111,12 @@
    "funding_ru": "Плата за перенос (deferral) аттестаций не взимается; иные сборы на странице не указаны.",
    "entry_requirements_ru": "Только для кандидатов, посещавших PLTC до сессии мая 2026 включительно и не завершивших одну или несколько аттестаций/экзаменов (не сдали или отложили). Отложившие автоматически записываются на следующий цикл.",
    "pass_rate": null,
-   "upcoming_changes_ru": "Заменён программой PREP (CPLED).",
+   "upcoming_changes_ru": "PLTC закрыт в августе 2026 года, новых сессий не будет; заменён PREP (CPLED). Cycle 3 программы завершения — предварительный (02.03–06.04.2027).",
    "source_url": "https://www.lawsociety.bc.ca/licensing/pre-admission-training/prep-training-course/pltc-completion-program/",
    "secondary_urls": [],
    "verification": "первоисточник",
    "unverified_fields": [],
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-04",
    "zone": "NA"
   },
   "CA-CPLED-PREP": {
@@ -1138,7 +1138,7 @@
     {
      "start": "2027-02-12",
      "application_deadline": "2027-01-29",
-     "note_ru": "Accelerated, февраль 2027; регистрация 18.01–29.01.2027 (по сводному графику 2027 от 26.11.2026; ранее — с 11.01.2027) — в ближайшие 60 дней; фаза 3 до 16.04, Capstone 19–30.04.2027"
+     "note_ru": "Accelerated, февраль 2027; регистрация 18.01–29.01.2027 (в ближайшие 60 дней); фазы 1–2 — 12.02–04.03, фаза 3 — 05.03–16.04, Capstone 19–30.04.2027"
     },
     {
      "start": "2027-06-07",
@@ -1166,19 +1166,20 @@
      "valid_from": "2026-09-01"
     }
    ],
-   "funding_ru": "Платит кандидат или фирма; плюс налог (5% GST в BC, AB, MB, SK, NU; 14% HST в NS). Для потоков, начавшихся до сентября 2026, — 6100 CAD. Возможна субсидия палаты провинции, выплачиваемая плательщику. Оплата целиком или по фазам.",
+   "funding_ru": "Платит кандидат или фирма полностью или по фазам (онлайн-платёж, EFT или банковский перевод; карты и чеки не принимаются); плюс налог (5% GST в BC, AB, MB, SK, NU; 14% HST в NS). Для потоков, начавшихся до сентября 2026, — 6100 CAD. Палаты AB, MB, SK, NS, NU и BC могут выплачивать субсидию плательщику.",
    "entry_requirements_ru": "Статус student-at-law / articling.",
    "pass_rate": null,
-   "upcoming_changes_ru": "График 2027 обновлён 26.11.2026 (открытие регистрации февральского Accelerated — 18.01.2027 вместо 11.01.2027); график может меняться.",
+   "upcoming_changes_ru": "График 2027 (PREP Key Dates, ред. 26.11.2026) может меняться; детальное расписание — после открытия регистрации.",
    "source_url": "https://cpled.ca/our-programs/practice-readiness-education-program-prep/tuition-and-payment-information/",
    "secondary_urls": [
     "https://cpled.ca/our-programs/practice-readiness-education-program-prep/program-schedule/",
-    "https://cpled.ca/wp-content/uploads/2026/11/PREP-Key-Dates-2027-All-final-26-11-2026.pdf",
-    "https://cpled.ca/wp-content/uploads/2026/11/Acc-PREP-Key-Dates-February-2027-detailed-draft-02-11-2026.pdf"
+    "https://cpled.ca/wp-content/uploads/2026/11/PREP-Key-Dates-2027-All-final-26-11-2026.pdf"
    ],
    "verification": "первоисточник",
-   "unverified_fields": [],
-   "checked_at": "2026-11-27",
+   "unverified_fields": [
+    "entry_requirements_ru"
+   ],
+   "checked_at": "2026-12-04",
    "zone": "NA"
   },
   "CA-FLSC-NCA-ASSESSMENT": {
@@ -1307,49 +1308,49 @@
      "date": "2026-11-03",
      "date_end": null,
      "booking_deadline": "2026-09-21",
-     "note_ru": "Barrister, осенняя сессия 2026"
+     "note_ru": "Barrister, осенняя сессия 2026 (состоялся)"
     },
     {
      "date": "2026-11-17",
      "date_end": null,
      "booking_deadline": "2026-10-02",
-     "note_ru": "Solicitor, осенняя сессия 2026 (Торонто, Оттава) — состоялся в период мониторинга"
+     "note_ru": "Solicitor, осенняя сессия 2026 (состоялся)"
     },
     {
      "date": "2027-02-25",
      "date_end": null,
      "booking_deadline": "2027-01-12",
-     "note_ru": "Barrister, зимняя сессия 2027; срок регистрации, переноса/отмены и запроса особых условий — 12.01.2027 (в ближайшие 60 дней)"
+     "note_ru": "Barrister, зимняя сессия 2027 (Торонто, Оттава); регистрация на дату, перенос/отмена и запрос особых условий — до 12.01.2027 (в ближайшие 60 дней); заявка в Licensing Process — до 10.11.2026 (истекла)"
     },
     {
      "date": "2027-03-11",
      "date_end": null,
      "booking_deadline": "2027-01-27",
-     "note_ru": "Solicitor, зимняя сессия 2027; регистрация и перенос — до 27.01.2027, особые условия — до 12.01.2027"
+     "note_ru": "Solicitor, зимняя сессия 2027 (Торонто, Оттава); регистрация и перенос/отмена — до 27.01.2027 (в ближайшие 60 дней), особые условия — до 12.01.2027"
     },
     {
      "date": "2027-06-08",
      "date_end": null,
      "booking_deadline": "2027-04-28",
-     "note_ru": "Barrister, летняя сессия 2027 (регистрация на 2027–28 ещё не открыта)"
+     "note_ru": "Barrister, летняя сессия 2027 (Торонто, Оттава, London, Windsor, Thunder Bay); регистрация на сессии 2027–28 ещё не открыта; особые условия, регистрация и перенос — до 28.04.2027"
     },
     {
      "date": "2027-06-22",
      "date_end": null,
      "booking_deadline": "2027-05-12",
-     "note_ru": "Solicitor, летняя сессия 2027"
+     "note_ru": "Solicitor, летняя сессия 2027; особые условия — до 28.04.2027, регистрация и перенос — до 12.05.2027"
     },
     {
      "date": "2027-11-02",
      "date_end": null,
      "booking_deadline": "2027-09-20",
-     "note_ru": "Barrister, осенняя сессия 2027"
+     "note_ru": "Barrister, осенняя сессия 2027 (места TBD)"
     },
     {
      "date": "2027-11-16",
      "date_end": null,
      "booking_deadline": "2027-10-04",
-     "note_ru": "Solicitor, осенняя сессия 2027"
+     "note_ru": "Solicitor, осенняя сессия 2027; особые условия — до 20.09.2027"
     },
     {
      "date": "2028-02-22",
@@ -1390,7 +1391,7 @@
      "amount": 100,
      "currency": "CAD",
      "item_ru": "учебные материалы к каждому экзамену",
-     "period_ru": "за экзамен",
+     "period_ru": "за экзамен, 2026/2027",
      "valid_from": null
     },
     {
@@ -1434,23 +1435,43 @@
      "item_ru": "административный сбор MPP за Experiential Training",
      "period_ru": "разово",
      "valid_from": null
+    },
+    {
+     "amount": 890,
+     "currency": "CAD",
+     "item_ru": "экзамен Barrister (только экзамен)",
+     "period_ru": "за попытку, лицензионный год 2027/2028",
+     "valid_from": null
+    },
+    {
+     "amount": 890,
+     "currency": "CAD",
+     "item_ru": "экзамен Solicitor (только экзамен)",
+     "period_ru": "за попытку, лицензионный год 2027/2028",
+     "valid_from": null
+    },
+    {
+     "amount": 100,
+     "currency": "CAD",
+     "item_ru": "учебные материалы к каждому экзамену",
+     "period_ru": "за экзамен, лицензионный год 2027/2028",
+     "valid_from": null
     }
    ],
    "funding_ru": "Оплачивает кандидат (плюс применимые налоги), онлайн через LSO Connects или помесячный план (MPP: 50 CAD за Experiential Training, 25 CAD за экзамен); фирма может возместить сборы. Сбор за Experiential Training (articling или LPP) — 2800 CAD. Сбор за экзамен при неявке не возвращается, кроме одобренного excused absence.",
    "entry_requirements_ru": "Канадский юридический диплом или сертификат NCA.",
    "pass_rate": null,
-   "upcoming_changes_ru": "26.11.2026 Комитет PD&C представил Конвокации доклад «Modernization of Lawyer Licensing Assessment: Consultation Findings and Next Steps» (более 400 отзывов на консультацию, закрытую в начале 2026 года); решение о будущей модели лицензионной оценки не принято, будет дополнительная консультация, модель планируется представить на утверждение до конца 2027 года. Опубликованы даты сессий 2027–28; регистрация на них ещё не открыта (по состоянию на 2026-11-27).",
+   "upcoming_changes_ru": "На странице сборов опубликованы ставки 2027/2028: экзамены Barrister и Solicitor — по 890 CAD (в 2026/2027 — 865 CAD), учебные материалы — 100 CAD; прочие сборы 2027/2028 не опубликованы. Регистрация на сессии 2027–28 ещё не открыта (на 04.12.2026). Модернизация лицензионной оценки: доклад PD&C Конвокации 26.11.2026 — решение не принято, планируется дополнительная консультация, модель — на утверждение до конца 2027 года (не перепроверено в этом запуске).",
    "source_url": "https://lso.ca/becoming-licensed/lawyer-licensing-process/licensing-examinations/examination-dates-and-deadlines",
    "secondary_urls": [
-    "https://lso.ca/becoming-licensed/lawyer-licensing-process/application-process/payment-and-fees-overview",
-    "https://lso.ca/news-events/news/latest-news-2026/modernization-of-lawyer-licensing-assessment",
-    "https://lawsocietyontario-dwd0dscmayfwh7bj.a01.azurefd.net/media/lso/media/about/convocation/2026/convocation-november-2026-professional-development-competence-committee-report.pdf"
+    "https://lso.ca/becoming-licensed/lawyer-licensing-process/application-process/payment-and-fees-overview"
    ],
    "verification": "первоисточник",
    "unverified_fields": [
-    "entry_requirements_ru"
+    "entry_requirements_ru",
+    "upcoming_changes_ru"
    ],
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-04",
    "zone": "NA"
   },
   "CA-ON-LSO-LPP": {
@@ -1565,7 +1586,7 @@
     {
      "start": "2027-01-05",
      "application_deadline": "2026-11-06",
-     "note_ru": "сессия зимы 2027 (05.01–21.04.2027); запись закрылась 06.11.2026; оплата блока 1 (3032,50 CAD) — до 08.01.2027 (в ближайшие 60 дней)"
+     "note_ru": "сессия зимы 2027 (05.01–21.04.2027); запись закрылась 06.11.2026; оплата блока 1 (3032,50 CAD) — до 08.01.2027 (в ближайшие 60 дней). Блок 2 зимы 2027: пре-клиника 25.01–02.02.2027, оплата — до 29.01.2027"
     }
    ],
    "exam_dates": [
@@ -1585,25 +1606,25 @@
      "date": "2026-12-09",
      "date_end": null,
      "booking_deadline": null,
-     "note_ru": "Éthique, déontologie et pratique professionnelle (блок 1, осень 2026); курсы до 02.12.2026 (в ближайшие 60 дней)"
+     "note_ru": "Éthique, déontologie et pratique professionnelle (блок 1, осень 2026); курсы 23.11–02.12.2026 завершены; экзамен в ближайшие 60 дней"
     },
     {
      "date": "2027-03-11",
      "date_end": null,
      "booking_deadline": null,
-     "note_ru": "Droit appliqué (зима 2027)"
+     "note_ru": "Droit appliqué (зима 2027; курсы 05.01–10.03.2027)"
     },
     {
      "date": "2027-04-01",
      "date_end": null,
      "booking_deadline": null,
-     "note_ru": "Théorie d'une cause et rédaction (зима 2027)"
+     "note_ru": "Théorie d'une cause et rédaction (зима 2027; курсы 15–25.03.2027)"
     },
     {
      "date": "2027-04-21",
      "date_end": null,
      "booking_deadline": null,
-     "note_ru": "Éthique et déontologie (зима 2027)"
+     "note_ru": "Éthique, déontologie et pratique professionnelle (зима 2027; курсы 05–14.04.2027)"
     },
     {
      "date": "2027-06-30",
@@ -1630,20 +1651,6 @@
      "currency": "CAD",
      "item_ru": "плата за обучение (налоги включены), два блока по 3032,50",
      "period_ru": "2026–2027 учебный год",
-     "valid_from": null
-    },
-    {
-     "amount": 201.2,
-     "currency": "CAD",
-     "item_ru": "сбор за поступление (налоги включены)",
-     "period_ru": "2026–2027",
-     "valid_from": null
-    },
-    {
-     "amount": 680,
-     "currency": "CAD",
-     "item_ru": "учебная документация",
-     "period_ru": "2026–2027",
      "valid_from": null
     },
     {
@@ -1696,33 +1703,40 @@
      "valid_from": null
     },
     {
-     "amount": 27,
-     "currency": "CAD",
-     "item_ru": "доставка Collection de droit (по выбору)",
-     "period_ru": "разово, 2026–2027",
-     "valid_from": null
-    },
-    {
      "amount": 18,
      "currency": "CAD",
      "item_ru": "заявление о продлении срока прохождения программы",
      "period_ru": "за заявление",
      "valid_from": null
+    },
+    {
+     "amount": 18,
+     "currency": "CAD",
+     "item_ru": "заявление о переводе в другой центр",
+     "period_ru": "за заявление, 2026–2027",
+     "valid_from": null
+    },
+    {
+     "amount": 11,
+     "currency": "CAD",
+     "item_ru": "справка об обучении/стаже, дубликат налогового документа или официальная выписка оценок",
+     "period_ru": "за экземпляр, 2026–2027",
+     "valid_from": null
     }
    ],
-   "funding_ru": "Оплачивает кандидат картой онлайн, только полностью; срок оплаты блока 1 зимней сессии — 08.01.2027; блока 2 — 29.01.2027, 21.05.2027 или 27.08.2027 в зависимости от периода. Плата за обучение даёт налоговые документы (Relevé 8, T2202), кроме взноса в студенческую ассоциацию и платы за документацию. Сбор за поступление 201,20 CAD: 76,85 — Школе, 124,35 — Comité d'accès à la profession. Дополнительно взносы в студенческую ассоциацию (10–45 CAD) и медицинскую/стоматологическую страховку (400–406,45 CAD) по центру.",
+   "funding_ru": "Оплачивает кандидат онлайн картой Mastercard или Visa, только полностью (частичная оплата невозможна); блок 1 зимней сессии — до 08.01.2027; блок 2 — до 29.01.2027, 21.05.2027 или 27.08.2027 в зависимости от периода. Сведения о сборе за поступление (201,20 CAD), плате за документацию (680 CAD), страховке и взносах ассоциации в этом запуске не перепроверены и исключены из costs.",
    "entry_requirements_ru": "Диплом первого цикла по праву (бакалавриат/лицензия квебекских университетов, BCL/LLB McGill) либо решение Comité des équivalences.",
    "pass_rate": null,
    "upcoming_changes_ru": null,
    "source_url": "https://www.ecoledubarreau.qc.ca/candidats/droits-de-scolarite/",
    "secondary_urls": [
-    "https://prod.ecoledubarreau.qc.ca/media/ekrh2mbj/aide-memoire-date-calendrier-2026-2027.pdf",
-    "https://www.ecoledubarreau.qc.ca/candidats/admission-et-inscription/inscription/",
-    "https://www.ecoledubarreau.qc.ca/candidats/admission-et-inscription/admission/"
+    "https://prod.ecoledubarreau.qc.ca/media/ekrh2mbj/aide-memoire-date-calendrier-2026-2027.pdf"
    ],
    "verification": "первоисточник",
-   "unverified_fields": [],
-   "checked_at": "2026-11-27",
+   "unverified_fields": [
+    "entry_requirements_ru"
+   ],
+   "checked_at": "2026-12-04",
    "zone": "NA"
   },
   "CH-GE-ECAV-BREVET": {
@@ -1869,6 +1883,11 @@
      "start": null,
      "application_deadline": null,
      "note_ru": "2026 г.: онлайн-регистрация на 客观题 2026-06-15 — 2026-06-29 18:00 (объявление округа Шанхай по объявлению Минюста № 6 2026 г.); регистрация и оплата 主观题 — 2026-09-19 08:00 — 2026-09-23 18:00. Сведения о 2027 г. не опубликованы (обычно объявление Минюста — около июня)."
+    },
+    {
+     "start": "2026-12-01",
+     "application_deadline": "2026-12-05",
+     "note_ru": "Заявление о присвоении 法律职业资格 сдавшим 2026 г. (объявление Минюста № 12 по перепечатке Синьхуа): онлайн 2026-12-01 08:00 — 2026-12-05 24:00; подача документов лично 2026-12-25 — 2026-12-31; единая дата приёма — 2027-01-04; по 20 рабочих дней на проверку провинцией и на утверждение Минюстом."
     }
    ],
    "exam_dates": [
@@ -1876,16 +1895,18 @@
      "date": "2026-10-18",
      "date_end": null,
      "booking_deadline": "2026-09-23",
-     "note_ru": "主观题 2026 г.; результаты 客观题 объявлены 2026-09-19."
+     "note_ru": "主观题 2026 г.; результаты 客观题 объявлены 2026-09-19; результаты 主观题 опубликованы 2026-11-27 (объявление Минюста № 12 от 2026-11-24, по перепечатке Синьхуа)."
     }
    ],
    "costs": [],
    "funding_ru": "Платит кандидат; сумма сбора не найдена.",
    "entry_requirements_ru": "Высшее юридическое образование; по политике смягчения на 2026–2030 гг. в определённых районах допускается бакалавриат по любой специальности.",
    "pass_rate": null,
-   "upcoming_changes_ru": "Проходной балл 客观题 2026: 180 по стране, в районах со смягчением — 140/150/160 (объявление Минюста № 9, по вторичным источникам). Результаты 主观题 2026 к 2026-11-13 не найдены.",
-   "source_url": "https://www.eol.cn/kaoshi/gwy/flzyzg/",
+   "upcoming_changes_ru": "Проходной балл 主观题 2026: 108 по стране; в районах со смягчением — 85 (Тибет), 90 (тибетские уезды Цинхая, Сычуани, Юньнани, Ганьсу, южный Синьцзян, Ляншань, Нуцзян, Линься, ключевые уезды поддержки), 95 (прочие районы); для сдающих на языках меньшинств — отдельный стандарт. Заявление о проверке подсчёта баллов — в течение 15 дней с 2026-11-27. Проходной балл 客观题 2026: 180 по стране (140/150/160 со смягчением; по вторичным источникам). Сведения о 2027 г. не опубликованы.",
+   "source_url": "https://www.news.cn/legal/20261126/23a27ad1658d42ddbe24c154da42242c/c.html",
    "secondary_urls": [
+    "https://www.news.cn/legal/20261126/23a27ad1658d42ddbe24c154da42242c/c.html",
+    "https://m.gmw.cn/2026-11/26/content_1304589642.htm",
     "https://www.eol.cn/kaoshi/gwy/flzyzg/",
     "https://finance.sina.cn/2026-09-18/detail-inishkur3096601.d.html"
    ],
@@ -1897,7 +1918,7 @@
     "upcoming_changes_ru",
     "curriculum_ru"
    ],
-   "checked_at": "2026-11-13",
+   "checked_at": "2026-12-04",
    "zone": "AS"
   },
   "DE-BY-LJPA-ZJS": {
@@ -2060,13 +2081,13 @@
      "date": "2026-10-26",
      "date_end": null,
      "booking_deadline": null,
-     "note_ru": "Экзамен 14:00–17:00 (прошёл); темы: God advokatskik II, клиентский счёт, бухгалтерская отчётность"
+     "note_ru": "Экзамен 14:00–17:00 (прошёл). Результаты разосланы участникам по e-mail 2026-12-03; опубликованы экзаменационное задание с указаниями по оценке. Число участников и доля сдавших на странице не указаны."
     },
     {
      "date": "2027-02-01",
      "date_end": null,
      "booking_deadline": "2026-12-21",
-     "note_ru": "Экзамен 15:00–18:00 в Копенгагенском университете; запись открывается 2026-11-30 (понедельник), срок записи — 2026-12-21 16:00; темы публикуются 2027-01-04 (экзаменуемые получают их по e-mail не позднее чем за 4 недели). Отказ — не позднее чем за 5 недель до экзамена, иначе засчитывается как попытка. Подтверждено на странице 2026-11-27."
+     "note_ru": "Экзамен 15:00–18:00; запись открыта с 2026-11-30, срок — 2026-12-21 16:00; темы публикуются 2027-01-04 (и рассылаются по e-mail не позднее чем за 4 недели). Отказ — письменно не позднее чем за 5 недель до экзамена, иначе засчитывается как попытка; при болезни — уведомить в день экзамена, справка в течение 2 недель. Подтверждено на странице 2026-12-04."
     }
    ],
    "costs": [
@@ -2130,16 +2151,15 @@
    "funding_ru": "Каждый курс выставляется отдельно за 2–4 недели до начала; счёт выписывается работодателю, если не согласовано иное. Письменный экзамен бесплатный.",
    "entry_requirements_ru": "Сданный juridisk kandidateksamen (магистр права); для экзамена — запись и оплата всех восьми курсов, завершённых до дня экзамена.",
    "pass_rate": null,
-   "upcoming_changes_ru": "2026-11-19 опубликован план курсов (Kursusplan) на первое полугодие 2027 г. — состав потоков в тексте страницы не раскрыт. Цены 2027 г. на 2026-11-27 не опубликованы: страница прямо указывает, что цены действуют для курсов 2026 г. и для курсов на стыке лет могут меняться. 2026-11-26 опубликован раздел «Вопросы и ответы» об обучении, судебной пробе и письменном экзамене (содержание не проверялось).",
+   "upcoming_changes_ru": "Цены 2027 г. на 2026-12-04 не опубликованы: страница цен (последнее обновление 2026-01-07) прямо указывает, что цены действуют для курсов 2026 г., а для курсов на стыке лет могут меняться. 2026-12-02 обновлены страницы о retssagsprøven i en fiktiv sag (судебная проба по вымышленному делу; цена «варьируется»), 2026-12-03 — архив прошлых экзаменационных заданий.",
    "source_url": "https://www.advokatsamfundet.dk/uddannelse/advokateksamen/",
    "secondary_urls": [
     "https://www.advokatsamfundet.dk/uddannelse/advokatuddannelsen/pris-og-praktisk-information/",
-    "https://www.advokatsamfundet.dk/uddannelse/advokateksamen/eksamensemner",
     "https://www.advokatsamfundet.dk/uddannelse/advokateksamen/offentliggorelse-af-eksamensresultat/"
    ],
    "verification": "первоисточник",
    "unverified_fields": [],
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-04",
    "zone": "EU"
   },
   "ES-MJ-PRUEBA-ABOGACIA": {
@@ -2163,26 +2183,30 @@
      "date": "2026-07-02",
      "date_end": null,
      "booking_deadline": null,
-     "note_ru": "Prueba 2026 по Orden PJC/298/2026 от 24 марта; оценки опубликованы резолюцией DG от 2026-08-06 (индивидуально через sede.mjusticia.gob.es). Вторая prueba 2026 была объявлена Минюстом на второе полугодие 2026 г. (нота от апреля–мая 2026), но на 2026-10-22, по заявлению ICAM, созыв не опубликован; по правилам созыв публикуется в BOE за три месяца до проведения."
+     "note_ru": "Prueba 2026 по Orden PJC/298/2026 от 24 марта; оценки опубликованы резолюцией DG от 2026-08-06 (индивидуально через sede.mjusticia.gob.es). Вторая prueba 2026 была объявлена Минюстом на второе полугодие 2026 г. (нота от апреля–мая 2026), но на 2026-10-22, по заявлению ICAM, созыв не опубликован; по правилам созыв публикуется в BOE за три месяца до проведения. По сообщениям СМИ от 2026-11-24 со ссылкой на источники в Минюсте, следующая prueba (впервые совместная для Abogacía и Procura) пройдёт «в первые недели января» 2027 г.; точная дата и созыв в BOE на 2026-12-04 не найдены; сайт mjusticia.gob.es недоступен (ошибка)."
     }
    ],
    "costs": [],
    "funding_ru": "Участие в prueba бесплатное (по вторичным данным).",
    "entry_requirements_ru": null,
    "pass_rate": null,
-   "upcoming_changes_ru": "Вторая prueba 2026 не созвана (по данным ICAM на 2026-10-22); при требовании публикации в BOE за 3 месяца проведение в 2026 г. маловероятно — это вывод, не официальное сообщение.",
+   "upcoming_changes_ru": "Проект Real Decreto о новом Reglamento de Acceso a la Abogacía y la Procura (документы Минюста датированы 2026-11-06, информационное обнародование): совместная prueba для адвокатуры и прокуры, сокращение минимального стажа для turno de oficio с трёх лет до одного; по сообщениям СМИ, утверждение Советом министров ожидается «в ближайшие недели», после публикации в BOE будет созвана prueba (проведение — в течение месяца от созыва). Проект, не принятое правило; первоисточник открыть не удалось.",
    "source_url": "https://www.mjusticia.gob.es/es/Ciudadano/EmpleoPublico/Documents/Acceso_Abogacia_y_Procura/RESOLUCI%C3%93N%20PUBLICACI%C3%93N%20CALIFICACIONES%20Abogac%C3%ADa%202026.pdf",
    "secondary_urls": [
     "https://www.mjusticia.gob.es/es/Ciudadano/EmpleoPublico/Documents/nota_informativa_conjunta_pruebas_2026.pdf",
     "https://web.icam.es/el-icam-reclama-a-bolanos-que-convoque-con-urgencia-el-segundo-examen-de-acceso-a-la-abogacia-para-no-bloquear-el-futuro-de-los-jovenes-abogados/",
-    "https://blog.opositatest.com/convocatoria-prueba-abogacia/"
+    "https://blog.opositatest.com/convocatoria-prueba-abogacia/",
+    "https://www.legaltoday.com/portada-2/portada-1/el-ministerio-de-justicia-anuncia-que-la-proxima-prueba-de-acceso-a-la-abogacia-tendra-lugar-durante-las-primeras-semanas-de-enero-2026-11-24/",
+    "https://www.mjusticia.gob.es/es/AreaTematica/ActividadLegislativa/Documents/06-11-2026_proyecto_RD_Reglamento_%20Acceso_Abogacia_y_Procura.pdf"
    ],
    "verification": "первоисточник",
    "unverified_fields": [
     "curriculum_ru",
-    "funding_ru"
+    "exam_dates",
+    "funding_ru",
+    "upcoming_changes_ru"
    ],
-   "checked_at": "2026-11-13",
+   "checked_at": "2026-12-04",
    "zone": "EU"
   },
   "ES-UNIV-MASTER-ACCESO": {
@@ -2262,26 +2286,28 @@
      "date": "2026-12-01",
      "date_end": null,
      "booking_deadline": null,
-     "note_ru": "Публикация результатов admission сессии 2026 (каждым университетом 1 декабря или в следующий рабочий день; IEJ и CNB); устные экзамены — с первой половины ноября 2026, календарь устанавливает каждый университет. На 2026-11-27 arrêté о датах сессии 2027 не найден."
+     "note_ru": "Результаты admission сессии 2026 опубликованы 2026-12-01 (сообщение CNB с поимёнными списками по центрам — около 50 PDF; сводная статистика не приведена). На 2026-12-04 arrêté о датах сессии 2027 не найден; страница CNB о сессии 2027 не содержит дат."
     }
    ],
    "costs": [],
    "funding_ru": null,
    "entry_requirements_ru": "Первые 60 кредитов магистратуры по праву (M1) или признанный эквивалент — до 1 августа года экзамена; для допуска к профессии с 2025-01-01 требуется M2. Доктора права, защитившиеся после 2024-12-31, при определённом стаже освобождаются от экзамена (ст. 54 декрета 91-1197). Ограничение числа попыток (три) — по вторичным данным.",
    "pass_rate": null,
-   "upcoming_changes_ru": "Решение CNB (DCN) о формировании élèves-avocats, принятое на AG 2026-11-05 (сообщение CNB от 2026-11-10), применяется с программ обучения с 2028-01-01 (промоция 2028–2029): дистанционное обучение ограничено 30 % обязательных занятий, ИИ включён в базовое обучение, усилена деонтология (включая ПОД/ФТ), CAPA внесён в RNCP. На вступительный экзамен CRFPA решение не распространяется (страница CNB о нём не говорит).",
+   "upcoming_changes_ru": "Решение CNB (DCN) о формировании élèves-avocats, принятое на AG 2026-11-05 (сообщение CNB от 2026-11-10), применяется с программ обучения с 2028-01-01 (промоция 2028–2029): дистанционное обучение ограничено 30 % обязательных занятий, ИИ включён в базовое обучение, усилена деонтология (включая ПОД/ФТ), CAPA внесён в RNCP. На вступительный экзамен CRFPA решение не распространяется (страница CNB о нём не говорит). Сообщение CNB от 2026-11-10: на 2027 г. взнос палат на финансирование CRFPA — 11,6 млн EUR (около 147 EUR на адвоката); промоция 2027–2028 оценивается в 4 621 élève-avocat (потенциальный рекорд).",
    "source_url": "https://cnb.avocat.fr/examen-d-acces-au-crfpa-2026-toutes-les-informations-utiles",
    "secondary_urls": [
     "https://cnb.avocat.fr/l-examen-d-acces-au-crfpa",
     "https://cnb.avocat.fr/toutes-les-conditions-d-acces-a-la-profession",
     "https://ufr-droit.unicaen.fr/wp-content/uploads/sites/39/2026/07/Formulaire-candidature-CRFPA-inscription-2026-2027.pdf",
-    "https://cnb.avocat.fr/actualite/le-cnb-adopte-une-nouvelle-decision-normative-encadrant-la-formation-des-eleves-avocats-applicable-a-compter-de-la-promotion-2028-2029"
+    "https://cnb.avocat.fr/actualite/le-cnb-adopte-une-nouvelle-decision-normative-encadrant-la-formation-des-eleves-avocats-applicable-a-compter-de-la-promotion-2028-2029",
+    "https://cnb.avocat.fr/actualite/resultats-d-admission-a-l-examen-d-entree-au-crfpa-session-2026",
+    "https://cnb.avocat.fr/actualite/le-cnb-vote-le-financement-des-crfpa-pour-2027"
    ],
    "verification": "первоисточник",
    "unverified_fields": [
     "entry_requirements_ru"
    ],
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-04",
    "zone": "EU"
   },
   "FR-EFB-FORMATION-INITIALE": {
@@ -2332,7 +2358,7 @@
    "provider_type": "регулятор_профессии",
    "program_name_original": "BSB Centralised Assessments (Civil Litigation, Criminal Litigation)",
    "program_name_ru": "Централизованные экзамены BSB (гражданский и уголовный процесс)",
-   "curriculum_ru": "Criminal Litigation; Civil Litigation (две письменные работы). Для сессий декабрь 2026, апрель 2027, август 2027 действует программа (syllabus) 2026–2027. В таблице централизованных экзаменов BQM Professional Ethics не указана.",
+   "curriculum_ru": "Criminal Litigation; Civil Litigation (две письменные работы). Для Civil Litigation на сессии декабрь 2026, апрель 2027, август 2027 действует программа 2026–2027; для Criminal Litigation — программа 2026 г. (версия декабря 2025 г.), к каким сессиям она относится, на странице не указано. В таблице централизованных экзаменов BQM Professional Ethics не указана.",
    "format": null,
    "language": "en",
    "duration_ru": null,
@@ -2343,19 +2369,61 @@
      "date": "2026-12-10",
      "date_end": "2026-12-17",
      "booking_deadline": null,
-     "note_ru": "Зимняя сессия: 10, 15 и 17 декабря 2026 г. Даты для Criminal Litigation и Civil Litigation (paper 1, paper 2) даны одной строкой таблицы; соответствие конкретной даты конкретному экзамену на странице не указано. Результаты направляются AETO до конца января 2027 г."
+     "note_ru": "Зимняя сессия: 10, 15 и 17 декабря 2026 г. (перепроверено 04.12.2026). Даты для Criminal Litigation и Civil Litigation (paper 1, paper 2) даны одной строкой таблицы; соответствие даты конкретному экзамену не указано. Результаты направляются AETO до конца января 2027 г.."
     },
     {
      "date": "2027-04-26",
      "date_end": "2027-04-30",
      "booking_deadline": null,
-     "note_ru": "Весенняя сессия: 26, 28 и 30 апреля 2027 г. Даты для Criminal Litigation и Civil Litigation (paper 1, paper 2) даны одной строкой таблицы; соответствие конкретной даты конкретному экзамену на странице не указано. Результаты — AETO к началу июня 2027 г."
+     "note_ru": "Весенняя сессия: 26, 28 и 30 апреля 2027 г.. Даты для Criminal Litigation и Civil Litigation (paper 1, paper 2) даны одной строкой таблицы; соответствие даты конкретному экзамену не указано. Результаты направляются AETO к началу июня 2027 г.."
     },
     {
      "date": "2027-08-16",
      "date_end": "2027-08-20",
      "booking_deadline": null,
-     "note_ru": "Летняя сессия: 16, 18 и 20 августа 2027 г. Даты для Criminal Litigation и Civil Litigation (paper 1, paper 2) даны одной строкой таблицы; соответствие конкретной даты конкретному экзамену на странице не указано. Результаты — AETO до конца сентября 2027 г."
+     "note_ru": "Летняя сессия: 16, 18 и 20 августа 2027 г.. Даты для Criminal Litigation и Civil Litigation (paper 1, paper 2) даны одной строкой таблицы; соответствие даты конкретному экзамену не указано. Результаты направляются AETO до конца сентября 2027 г.."
+    },
+    {
+     "date": "2027-11-29",
+     "date_end": "2027-12-03",
+     "booking_deadline": null,
+     "note_ru": "Зимняя сессия: 29 ноября, 1 и 3 декабря 2027 г.. Даты для Criminal Litigation и Civil Litigation (paper 1, paper 2) даны одной строкой таблицы; соответствие даты конкретному экзамену не указано. Результаты направляются AETO до конца января 2028 г.."
+    },
+    {
+     "date": "2028-04-20",
+     "date_end": "2028-04-27",
+     "booking_deadline": null,
+     "note_ru": "Весенняя сессия: 20, 25 и 27 апреля 2028 г.. Даты для Criminal Litigation и Civil Litigation (paper 1, paper 2) даны одной строкой таблицы; соответствие даты конкретному экзамену не указано. Результаты направляются AETO к началу июня 2028 г.."
+    },
+    {
+     "date": "2028-08-14",
+     "date_end": "2028-08-18",
+     "booking_deadline": null,
+     "note_ru": "Летняя сессия: 14, 16 и 18 августа 2028 г.. Даты для Criminal Litigation и Civil Litigation (paper 1, paper 2) даны одной строкой таблицы; соответствие даты конкретному экзамену не указано. Результаты направляются AETO до конца сентября 2028 г.."
+    },
+    {
+     "date": "2028-12-05",
+     "date_end": "2028-12-11",
+     "booking_deadline": null,
+     "note_ru": "Зимняя сессия: 5, 7 и 11 декабря 2028 г.. Даты для Criminal Litigation и Civil Litigation (paper 1, paper 2) даны одной строкой таблицы; соответствие даты конкретному экзамену не указано. Результаты направляются AETO до конца января 2029 г.."
+    },
+    {
+     "date": "2029-04-16",
+     "date_end": "2029-04-20",
+     "booking_deadline": null,
+     "note_ru": "Весенняя сессия: 16, 18 и 20 апреля 2029 г.. Даты для Criminal Litigation и Civil Litigation (paper 1, paper 2) даны одной строкой таблицы; соответствие даты конкретному экзамену не указано. Результаты направляются AETO к началу июня 2029 г.."
+    },
+    {
+     "date": "2029-08-20",
+     "date_end": "2029-08-24",
+     "booking_deadline": null,
+     "note_ru": "Летняя сессия: 20, 22 и 24 августа 2029 г.. Даты для Criminal Litigation и Civil Litigation (paper 1, paper 2) даны одной строкой таблицы; соответствие даты конкретному экзамену не указано. Результаты направляются AETO до конца сентября 2029 г.."
+    },
+    {
+     "date": "2029-12-10",
+     "date_end": "2029-12-14",
+     "booking_deadline": null,
+     "note_ru": "Зимняя сессия: 10, 12 и 14 декабря 2029 г.. Даты для Criminal Litigation и Civil Litigation (paper 1, paper 2) даны одной строкой таблицы; соответствие даты конкретному экзамену не указано. Результаты направляются AETO до конца января 2030 г.."
     }
    ],
    "costs": [
@@ -2381,14 +2449,14 @@
      "valid_from": null
     }
    ],
-   "funding_ru": "Сбор BSB взимается с AETO и, как правило, включён в стоимость Bar Course (с сентября 2026 г. — £1,190 за студента; сумма не перепроверялась 27.11.2026). Сборы за проверку и пересмотр результатов оплачивает студент; стоимость обычной проверки (clerical error check) — уточнять у AETO.",
+   "funding_ru": "Сбор BSB взимается с AETO и, как правило, включён в стоимость Bar Course (с сентября 2026 г. — £1,190 за студента; сумма в этом запуске не перепроверялась). Сборы за расширенную проверку и пересмотр результатов оплачивает студент; стоимость обычной проверки (clerical error check) — уточнять у AETO.",
    "entry_requirements_ru": "Обучение на Bar Course у AETO.",
    "pass_rate": {
     "value_percent": 61,
     "period_ru": "Civil Litigation, сессия апрель 2026 г., после вмешательства (1 839 кандидатов); Criminal Litigation — 66% (1 832); лучшие апрельские результаты в текущем формате",
     "source_url": "https://www.barstandardsboard.org.uk/asset/C0813C8C%2D38EB%2D4F19%2D833373E3F9C9C341/"
    },
-   "upcoming_changes_ru": null,
+   "upcoming_changes_ru": "Опубликован график сессий до зимы 2029 г. включительно. Результаты августовской сессии 2026 г. (отчёт председателя CEB) в этом запуске не найдены.",
    "source_url": "https://www.barstandardsboard.org.uk/training-qualification/bar-qualification-manual/part-2-for-students-pupils--transferring-lawyers/b2-syllabus.html",
    "secondary_urls": [
     "https://www.barstandardsboard.org.uk/asset/C0813C8C%2D38EB%2D4F19%2D833373E3F9C9C341/",
@@ -2398,7 +2466,7 @@
    "unverified_fields": [
     "funding_ru"
    ],
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-04",
    "zone": "CL"
   },
   "GB-ENG-BSB-PUPILLAGE": {
@@ -2420,7 +2488,7 @@
     {
      "start": null,
      "application_deadline": "2027-01-28",
-     "note_ru": "Цикл 2026/27 Pupillage Gateway (перепроверено 27.11.2026, без изменений): учётные записи кандидатов с 07.09.2026; публикация одобренных вакансий 20.11.2026 в 11:59, просмотр кандидатами с 23.11.2026 00:01; приём заявок 04.01.2027 11:00 — 28.01.2027 23:59, продлений нет; шортлистинг с 29.01/01.02.2027; предложения — 07.05.2027 09:30, принять — до 14.05.2027 09:30."
+     "note_ru": "Цикл 2026/27 Pupillage Gateway (перепроверено 04.12.2026, без изменений): учётные записи кандидатов с 07.09.2026; публикация одобренных вакансий 20.11.2026 в 11:59, просмотр кандидатами с 23.11.2026 00:01; приём заявок 04.01.2027 11:00 — 28.01.2027 23:59, продлений нет; шортлистинг с 29.01/01.02.2027; предложения — 07.05.2027 09:30, принять — до 14.05.2027 09:30."
     }
    ],
    "exam_dates": [],
@@ -2465,7 +2533,7 @@
    ],
    "verification": "первоисточник",
    "unverified_fields": [],
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-04",
    "zone": "CL"
   },
   "GB-ENG-ICCA-BARCOURSE": {
@@ -2646,7 +2714,7 @@
      "date": "2027-01-11",
      "date_end": "2027-01-15",
      "booking_deadline": "2026-11-23",
-     "note_ru": "FLK1, сессия январь 2027 г.; бронирование 22.09.2026 — 23.11.2026 (закрыто; страница BPP, перепроверено 27.11.2026; официальные страницы дат и окон бронирования на sqe.sra.org.uk отдают пустой ответ/блокировку). Новость SQE от 05.12.2025 подтверждает сессии SQE1 в январе и июле 2027 г."
+     "note_ru": "FLK1, сессия январь 2027 г.; бронирование 22.09.2026 — 23.11.2026 (закрыто). Перепроверено 04.12.2026 по странице BPP; официальная страница дат на sqe.sra.org.uk отдаёт пустой ответ. Новость SQE от 05.12.2025 подтверждает сессии SQE1 в январе и июле 2027 г."
     },
     {
      "date": "2027-01-18",
@@ -2658,7 +2726,7 @@
      "date": "2027-07-12",
      "date_end": "2027-07-16",
      "booking_deadline": null,
-     "note_ru": "FLK1, сессия июль 2027 г.; сроки бронирования не объявлены (BPP: TBC)."
+     "note_ru": "FLK1, сессия июль 2027 г.; окно бронирования на 04.12.2026 не объявлено (BPP: TBC)."
     },
     {
      "date": "2027-07-19",
@@ -2672,7 +2740,7 @@
      "amount": 2006,
      "currency": "GBP",
      "item_ru": "сбор за SQE1",
-     "period_ru": "за сессию (обе части FLK)",
+     "period_ru": "за сессию (обе части FLK); для бронирований с октября 2026 г.",
      "valid_from": "2026-09-01"
     },
     {
@@ -2690,12 +2758,12 @@
     "period_ru": "сессия июль 2026 г., все кандидаты, более 6 300 человек (первая попытка — 47%, годом ранее 46%; июль 2025 г. — 41%); подтверждено SRA Update issue 155 (октябрь 2026)",
     "source_url": "https://www.sra.org.uk/news/news/jul-sqe1-26/"
    },
-   "upcoming_changes_ru": "С января 2027 г. в каждой части FLK 170 вопросов вместо 180 (всего 340 вместо 360), вопросы сгруппированы по предметам. Консультация SRA по SQE Assessment Regulations (открыта 19.11.2026, до 23:59 11.02.2027): разрешить сдавать FLK1 и FLK2 в разных окнах, отменить лимит в три попытки, считать шестилетний срок от даты сдачи каждой части; решения о смягчающих обстоятельствах и нарушениях — панелям без Assessment Board (предложение 4 — сразу после решения LSB). Предложения 1–3 — с 2028 г. после одобрения LSB. По оценке SRA (при сохранении графика), сбор вырастет на £1.47 за FLK1 и FLK2 — в сборе 2027/28 для бронирований после сентября 2027 г. Это проект, не принятое правило. Консультация по Statement of Solicitor Competence и FLK — до 03.12.2026.",
+   "upcoming_changes_ru": "С января 2027 г. в каждой части FLK 170 вопросов вместо 180 (всего 340 вместо 360), вопросы сгруппированы по предметам. С экзаменов января 2027 г. действуют обновлённые политики Mitigating Circumstances и Fit to Sit (уточнён порядок сообщения о болезни и личных обстоятельствах). Консультация SRA по SQE Assessment Regulations (открыта 19.11.2026, до 23:59 11.02.2027): разрешить сдавать FLK1 и FLK2 в разных окнах, отменить лимит в три попытки, считать шестилетний срок от сдачи; решения о смягчающих обстоятельствах и нарушениях — панелям без Assessment Board. Предложения 1–3 — с 2028 г. после одобрения LSB. По оценке SRA, сбор вырастет на £1.47 (сбор 2027/28, бронирования после сентября 2027 г.). Это проект, не принятое правило. Консультация по Statement of Solicitor Competence и FLK закрыта 03.12.2026.",
    "source_url": "https://www.sra.org.uk/news/news/releases/sra-proposes-sqe/",
    "secondary_urls": [
-    "https://www.sra.org.uk/sra/consultations/consultation-listing/sqe-assessment-regulations/",
-    "https://www.sra.org.uk/news/sra-update/sra-update-issue-155-october-2026/",
+    "https://www.sra.org.uk/news/sqe-update/sqe-update-november-2026/",
     "https://www.sra.org.uk/news/sqe-update/sqe-update-april-2026/",
+    "https://www.sra.org.uk/sra/consultations/consultation-listing/sqe-assessment-regulations/",
     "https://www.sra.org.uk/news/news/jul-sqe1-26/",
     "https://sqe.sra.org.uk/news-item/2025/12/05/assessment-dates-published-for-2027-assessments",
     "https://www.bpp.com/courses/law/sqe/sqe-exam-dates-fees"
@@ -2704,7 +2772,7 @@
    "unverified_fields": [
     "exam_dates"
    ],
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-04",
    "zone": "CL"
   },
   "GB-ENG-SRA-SQE2": {
@@ -2728,13 +2796,13 @@
      "date": "2027-01-26",
      "date_end": "2027-02-04",
      "booking_deadline": "2026-12-04",
-     "note_ru": "Сессия январь 2027 г.: устная часть 26–27 и 28–29 января, письменная 2–4 февраля; бронирование 13.10.2026 — 04.12.2026 (страница BPP, перепроверено 27.11.2026; официальная страница дат недоступна)."
+     "note_ru": "Сессия январь 2027 г.: устная часть 26–27 и 28–29 января, письменная 2–4 февраля; бронирование 13.10.2026 — 04.12.2026 (закрывается в день проверки; страница BPP, перепроверено 04.12.2026; официальная страница дат недоступна)."
     },
     {
      "date": "2027-04-20",
      "date_end": "2027-05-14",
      "booking_deadline": null,
-     "note_ru": "Сессия апрель 2027 г.: письменная 20–22 апреля и 4–6 мая, устная 26–27, 28–29 апреля, 11–12 и 13–14 мая; бронирование TBC (BPP). SQE (05.12.2025): окно апреля 2027 г. начинается на неделю раньше обычного — в третью неделю месяца — и длится четыре недели."
+     "note_ru": "Сессия апрель 2027 г.: письменная 20–22 апреля и 4–6 мая, устная 26–27, 28–29 апреля, 11–12 и 13–14 мая; окно бронирования на 04.12.2026 не объявлено (BPP: TBC). SQE (05.12.2025): окно апреля 2027 г. начинается на неделю раньше обычного и длится четыре недели."
     },
     {
      "date": "2027-07-27",
@@ -2760,7 +2828,7 @@
      "amount": 3086,
      "currency": "GBP",
      "item_ru": "сбор за SQE2",
-     "period_ru": "за сессию",
+     "period_ru": "за сессию; для бронирований с октября 2026 г.",
      "valid_from": "2026-09-01"
     },
     {
@@ -2774,15 +2842,16 @@
    "funding_ru": "Оплачивает претендент или работодатель.",
    "entry_requirements_ru": "Сдача SQE1 (кроме освобождённых); сейчас до трёх попыток в течение шести лет.",
    "pass_rate": {
-    "value_percent": 83,
-    "period_ru": "сессия апрель 2026 г., почти 3 000 кандидатов (первая попытка — 85%, рекорд; октябрь 2025 г. — 78%)",
-    "source_url": "https://www.sra.org.uk/news/sqe-update/sqe-update-september-2026/"
+    "value_percent": 79,
+    "period_ru": "сессия июль 2026 г. (28.07–07.08.2026), 1 151 кандидат; первая попытка — 80%; апрель 2026 г. — 83%, январь 2026 г. — 80%",
+    "source_url": "https://www.sra.org.uk/news/sqe-update/sqe-update-november-2026/"
    },
-   "upcoming_changes_ru": "Консультация SRA (открыта 19.11.2026, до 23:59 11.02.2027): отменить лимит в три попытки и для SQE2, шестилетний срок считать от даты сдачи; вступление — в 2028 г. после одобрения LSB (проект). По оценке SRA, сбор за SQE2 вырастет на £1.49 (сбор 2027/28, бронирования после сентября 2027 г.). Консультация по Statement of Solicitor Competence — до 03.12.2026.",
-   "source_url": "https://www.sra.org.uk/news/sqe-update/sqe-update-april-2026/",
+   "upcoming_changes_ru": "С экзаменов января 2027 г. действуют обновлённые политики Mitigating Circumstances и Fit to Sit. Консультация SRA (открыта 19.11.2026, до 23:59 11.02.2027): отменить лимит в три попытки, шестилетний срок считать от сдачи; вступление — в 2028 г. после одобрения LSB (проект). По оценке SRA, сбор за SQE2 вырастет на £1.49 (сбор 2027/28). Консультация по Statement of Solicitor Competence закрыта 03.12.2026.",
+   "source_url": "https://www.sra.org.uk/news/sqe-update/sqe-update-november-2026/",
    "secondary_urls": [
+    "https://www.sra.org.uk/news/sqe-update/sqe-update-april-2026/",
     "https://www.sra.org.uk/sra/consultations/consultation-listing/sqe-assessment-regulations/",
-    "https://www.sra.org.uk/news/sqe-update/sqe-update-september-2026/",
+    "https://www.legalcheek.com/2026/11/latest-sqe2-pass-rate-comes-in-at-79/amp/",
     "https://sqe.sra.org.uk/news-item/2025/12/05/assessment-dates-published-for-2027-assessments",
     "https://www.bpp.com/courses/law/sqe/sqe-exam-dates-fees"
    ],
@@ -2790,7 +2859,7 @@
    "unverified_fields": [
     "exam_dates"
    ],
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-04",
    "zone": "CL"
   },
   "GB-NIR-QUB-IPLS": {
@@ -3450,7 +3519,7 @@
      "date": "2026-09-30",
      "date_end": "2026-10-12",
      "booking_deadline": "2026-08-20",
-     "note_ru": "Осенняя сессия 2026 г. (прошла). Перепроверено 27.11.2026: даты, сроки и сборы весенней сессии 2027 г. на странице по-прежнему не опубликованы; дата результатов осени 2026 г. не указана."
+     "note_ru": "Осенняя сессия 2026 г. (прошла). Перепроверено 04.12.2026: даты, сроки и сборы весенней сессии 2027 г. не опубликованы; дата результатов осени 2026 г. не указана (срок перепроверки — 14 дней с публикации результатов)."
     }
    ],
    "costs": [
@@ -3477,7 +3546,7 @@
    "secondary_urls": [],
    "verification": "первоисточник",
    "unverified_fields": [],
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-04",
    "zone": "CL"
   },
   "IE-LSI-PPC-HYBRID": {
@@ -3499,7 +3568,7 @@
     {
      "start": null,
      "application_deadline": "2026-10-02",
-     "note_ru": "Поток декабрь 2026 — декабрь 2027: семестр 1 — декабрь 2026 — апрель 2027, семестр 2 — май — июль 2027, семестр 3 — август — декабрь 2027, электива — апрель — июнь 2028. Заявки на гибридный PPC — до первой пятницы октября (02.10.2026; дата вычислена по правилу), поздние принимаются при наличии мест (+€80). Оплата курса — до середины ноября 2026 г. Перепроверено 27.11.2026: страница курса (обновлена 20.05.2026) называет начало семестра 1 — декабрь 2026 г. без точной даты; правило о сроке (первая пятница октября), сборы €990 / €12,100 / €80 и оплату к середине ноября 2026 г. подтверждает страница о подаче заявлений."
+     "note_ru": "Поток декабрь 2026 — декабрь 2027: семестр 1 — декабрь 2026 — апрель 2027, семестр 2 — май — июль 2027, семестр 3 — август — декабрь 2027 (с экзаменами), электива — апрель — июнь 2028 (во введении страницы — «следующие май и июнь», противоречие). Перепроверено 04.12.2026: страница курса (обновлена 20.05.2026) не изменилась, точная дата начала не указана. Срок заявок — первая пятница октября (02.10.2026; вычислено по правилу), сборы — по странице о подаче заявлений (27.11.2026)."
     }
    ],
    "exam_dates": [],
@@ -3538,7 +3607,7 @@
    "unverified_fields": [
     "intakes"
    ],
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-04",
    "zone": "CL"
   },
   "IN-BCI-AIBE": {
@@ -3568,7 +3637,7 @@
      "date": "2026-11-29",
      "date_end": null,
      "booking_deadline": "2026-10-27",
-     "note_ru": "Пресс-релиз BCI от 2026-07-18 («Tentative Schedule»): admit card — 2026-11-14, экзамен — 2026-11-29, результаты — 2027-01-07 — 2027-01-10. На портале регистрации экзамен указан как бумажный (Paper Pencil); там же окно возражений по ключу ответов — 2026-12-02 — 2026-12-09 (на портале есть явные опечатки в датах, требует сверки). На 2026-11-27 на allindiabarexamination.com новых уведомлений о переносе нет; висит объявление, что недостающие данные admit card будут выпущены в ближайшее время."
+     "note_ru": "Пресс-релиз BCI от 2026-07-18: admit card — 2026-11-14, экзамен — 2026-11-29, результаты — ориентировочно 2027-01-07 — 2027-01-10. На портале регистрации (проверено 2026-12-04) экзамен — бумажный (Paper Pencil), дата экзамена AIBE-XXII 29.11.2026 (в другой таблице портала — опечатка «14.11.2026»), окно возражений по ключу — 2026-12-02 — 2026-12-09. По СМИ (careerindia, 2026-12-01) экзамен проведён 2026-11-29; на 2026-12-04 официальный предварительный ключ ответов и число явившихся на allindiabarexamination.com не опубликованы."
     }
    ],
    "costs": [
@@ -3601,20 +3670,20 @@
     "period_ru": "AIBE XXI, экзамен 2026-06-07 (явились 175 701, сдали 115 805)",
     "source_url": "https://www.allindiabarexamination.com/img/PressReleasedated18.07.2026.pdf"
    },
-   "upcoming_changes_ru": "Экзамен AIBE XXII — 2026-11-29; окно возражений по предварительному ключу — 2026-12-02 — 2026-12-09 (по порталу регистрации); результаты — ориентировочно 2027-01-07 — 2027-01-10. Срок представления Enrolment Certificate для сдавших AIBE XIX и последующие по undertaking — 2027-01-06.",
+   "upcoming_changes_ru": "Окно возражений по предварительному ключу AIBE XXII — 2026-12-02 — 2026-12-09 (по порталу регистрации; сам ключ на официальных страницах на 2026-12-04 не найден; сбор за возражение 500 INR за вопрос — только по СМИ). Результаты — ориентировочно 2027-01-07 — 2027-01-10. Срок представления Enrolment Certificate для сдавших AIBE XIX и последующие по undertaking — 2027-01-06.",
    "source_url": "https://www.allindiabarexamination.com/img/PressReleasedated18.07.2026.pdf",
    "secondary_urls": [
     "https://www.allindiabarexamination.com/",
     "https://www.allindiabarexamination.com/img/SyllabusAIBE-XXIIExam.pdf",
     "https://aibe.digivarsity.online/WebApp/Forms/Home.aspx",
-    "https://news.careers360.com/aibe-22-admit-card-2026-out-allindiabarexamination-com-bci-competitive-examination-recruitment-hall-ticket-download-link-active",
-    "https://www.collegedekho.com/news/aibe-22-admit-card-2026-out-allindiabarexaminationcom-direct-link-activated-to-download-bci-hall-ticket-for-nov-29-exam-80413/"
+    "https://www.careerindia.com/news/aibe-22-answer-key-2026-download-provisional-key-check-scores-raise-objections-011-69467.html"
    ],
    "verification": "первоисточник",
    "unverified_fields": [
-    "costs"
+    "costs",
+    "upcoming_changes_ru"
    ],
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-04",
    "zone": "AS"
   },
   "IT-COA-SCUOLA-FORENSE": {
@@ -3678,7 +3747,7 @@
      "date": "2026-12-15",
      "date_end": "2026-12-16",
      "booking_deadline": "2026-11-11",
-     "note_ru": "Письменные работы с 9:00 при апелляционных судах. Жеребьёвка пар судов для проверки работ проведена 2026-11-19 (Verbale n. 1 комиссии при Минюсте): шесть групп A–F, суд Бари перенесён из группы D в C, Потенца — в F (по DM 2026-11-18 о дополнительных подкомиссиях); работы секции Больцано в жеребьёвке не участвуют. Пример: работы кандидатов Рима проверяет Милан, Милана — Неаполь, Неаполя — Рим. Число кандидатов не опубликовано (не найдено). Дата устного экзамена сообщается в личном кабинете не менее чем за 30 дней."
+     "note_ru": "Письменные работы с 9:00 при апелляционных судах. Жеребьёвка пар судов для проверки работ проведена 2026-11-19 (Verbale n. 1 комиссии при Минюсте): шесть групп A–F, суд Бари перенесён из группы D в C, Потенца — в F (по DM 2026-11-18 о дополнительных подкомиссиях); работы секции Больцано в жеребьёвке не участвуют. Пример: работы кандидатов Рима проверяет Милан, Милана — Неаполь, Неаполя — Рим. Число кандидатов не опубликовано (не найдено). Дата устного экзамена сообщается в личном кабинете не менее чем за 30 дней. На 2026-12-04 последнее сообщение на странице Минюста — от 2026-11-20 (DM 2026-11-18 о дополнительных подкомиссиях); об изменении дат или переносе не сообщалось."
     }
    ],
    "costs": [
@@ -3720,7 +3789,7 @@
    ],
    "verification": "первоисточник",
    "unverified_fields": [],
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-04",
    "zone": "EU"
   },
   "JP-COURTS-SHIHOSHUSHU": {
@@ -3825,7 +3894,7 @@
    "provider_type": "государственный_орган",
    "program_name_original": "司法試験予備試験",
    "program_name_ru": "Предварительный экзамен (альтернатива 法科大学院)",
-   "curriculum_ru": "短答式, 論文式, 口述.",
+   "curriculum_ru": "短答式: 法律基本科目 (憲法, 行政法, 民法, 商法, 民事訴訟法, 刑法, 刑事訴訟法) и 一般教養科目; 論文式: те же 7 法律基本科目, 1 選択科目 (倒産法, 租税法, 経済法, 知的財産法, 労働法, 環境法, 国際関係法 (公法系/私法系)) и 法律実務基礎科目 (民事・刑事); 口述: 法律実務基礎科目 (民事・刑事). Освобождения от предметов нет; прошлогодний успех на 論文式 не освобождает от 短答式.",
    "format": "очно",
    "language": "ja",
    "duration_ru": null,
@@ -3834,7 +3903,7 @@
     {
      "start": null,
      "application_deadline": "2027-03-12",
-     "note_ru": "令和9年 (2027): публикация объявления 2026-12-18; электронная подача 2027-02-15 — 2027-03-12; выдача бланков 2027-02-15 — 2027-03-05; почтовая подача 2027-03-01 — 2027-03-12."
+     "note_ru": "令和9年 (2027), решение комиссии от 2026-08-05: публикация объявления об экзамене 2026-12-18; электронная подача 2027-02-15 — 2027-03-12; выдача бланков 2027-02-15 — 2027-03-05; почтовая подача 2027-03-01 — 2027-03-12."
     }
    ],
    "exam_dates": [
@@ -3842,19 +3911,19 @@
      "date": "2027-01-23",
      "date_end": "2027-01-24",
      "booking_deadline": null,
-     "note_ru": "口述 цикла 2026 г. (Токио и окрестности). Даты объявления результатов цикла 2026 г. в открытом документе не найдены."
+     "note_ru": "口述 цикла 2026 г. (令和8年), Токио и окрестности. По Q&A Минюста: результаты 論文式 цикла 2026 г. — 2026-12-17 (около 16:00 на сайте Минюста), итоговые результаты — 2027-02-04."
     },
     {
      "date": "2027-07-18",
      "date_end": null,
      "booking_deadline": "2027-03-12",
-     "note_ru": "短答式 цикла 2027 г.; результаты 2027-08-05."
+     "note_ru": "短答式 цикла 2027 г. (令和9年); результаты 2027-08-05."
     },
     {
      "date": "2027-09-11",
      "date_end": "2027-09-12",
      "booking_deadline": "2027-03-12",
-     "note_ru": "論文式 цикла 2027 г.; результаты 2027-12-16."
+     "note_ru": "論文式 цикла 2027 г. (по всей стране, в принципе во всех 47 префектурах); результаты 2027-12-16."
     },
     {
      "date": "2028-01-22",
@@ -3863,21 +3932,35 @@
      "note_ru": "口述 цикла 2027 г.; итоговые результаты 2028-02-03."
     }
    ],
-   "costs": [],
-   "funding_ru": null,
-   "entry_requirements_ru": "Без образовательного ценза.",
+   "costs": [
+    {
+     "amount": 20000,
+     "currency": "JPY",
+     "item_ru": "сбор за экзамен при электронной подаче (цикл 2026 г.)",
+     "period_ru": "за попытку",
+     "valid_from": null
+    },
+    {
+     "amount": 21000,
+     "currency": "JPY",
+     "item_ru": "сбор за экзамен при почтовой подаче (цикл 2026 г.)",
+     "period_ru": "за попытку",
+     "valid_from": null
+    }
+   ],
+   "funding_ru": "Платит кандидат; уплаченный сбор не возвращается, даже если кандидат не явился (по Q&A Минюста 2026 г.).",
+   "entry_requirements_ru": "Ограничений по допуску и по числу попыток/сроку нет (受験資格及び受験期間の制限はありません — Q&A Минюста 2026 г.).",
    "pass_rate": null,
-   "upcoming_changes_ru": null,
+   "upcoming_changes_ru": "Объявление об экзамене 2027 г. — 2026-12-18; размер сбора для цикла 2027 г. будет указан в нём (на 2026-12-04 известен только сбор цикла 2026 г.).",
    "source_url": "https://www.moj.go.jp/content/001467576.pdf",
    "secondary_urls": [
+    "https://www.moj.go.jp/jinji/shihoushiken/jinji07_00210.html",
     "https://www.moj.go.jp/content/001446016.pdf",
     "https://www.moj.go.jp/content/001468890.pdf"
    ],
    "verification": "первоисточник",
-   "unverified_fields": [
-    "entry_requirements_ru"
-   ],
-   "checked_at": "2026-11-13",
+   "unverified_fields": [],
+   "checked_at": "2026-12-04",
    "zone": "AS"
   },
   "KG-MINJUST-KVALEKZAMEN": {
@@ -3964,7 +4047,7 @@
    "provider_type": "государственный_орган",
    "program_name_original": "변호사시험 (2027년도 제16회)",
    "program_name_ru": "Экзамен на адвоката (16-й, 2027 г.)",
-   "curriculum_ru": null,
+   "curriculum_ru": "공법, 민사법, 형사법 и 1 선택과목 (по вторичному источнику).",
    "format": "очно",
    "language": "ko",
    "duration_ru": null,
@@ -3973,25 +4056,46 @@
     {
      "start": null,
      "application_deadline": "2026-10-13",
-     "note_ru": "План 16-го экзамена объявлен 2026-09-04 (подробности — во вложении .hwp; на 2026-11-27 страница moj.go.kr открывается только через WebFetch, вложение и прямое соединение недоступны — сброс соединения). Приём заявлений 2026-10-07 09:00 — 2026-10-13 18:00 (объявление от 2026-10-02). Дата экзамена официально не подтверждена (по блогу — январь 2027); объявлений о месте проведения и статистики приёма заявлений 16-го экзамена на moj.go.kr не найдено."
+     "note_ru": "План 16-го экзамена объявлен 2026-09-04 (вложение .hwp). Приём заявлений 2026-10-07 09:00 — 2026-10-13 18:00. 2026-11-30 Минюст опубликовал объявление о дате, месте и правилах для экзаменуемых (вложение .hwpx; вложение недоступно — сброс соединения с moj.go.kr); на странице объявления: распечатка 응시표 с 2026-12-01 09:00 на сайте приёма заявлений, место — указывается индивидуально в 응시표. 2026-11-19 Минюст предупредил, что правила будут ужесточены из-за случаев списывания с помощью смарт-очков и телефонов."
     }
    ],
-   "exam_dates": [],
-   "costs": [],
+   "exam_dates": [
+    {
+     "date": "2027-01-12",
+     "date_end": "2027-01-16",
+     "booking_deadline": "2026-10-13",
+     "note_ru": "Только по вторичному источнику (yugacrew.com со ссылкой на 법무부공고 제2026-329호): 2027-01-12 — 2027-01-16, 2027-01-14 — день отдыха; объявление результатов — около 2027-04-23. Первоисточник (вложение к объявлению от 2026-11-30) не открыт."
+    }
+   ],
+   "costs": [
+    {
+     "amount": 200000,
+     "currency": "KRW",
+     "item_ru": "сбор за экзамен (по 변호사시험법 시행규칙), без платы за обработку платежа",
+     "period_ru": "за попытку",
+     "valid_from": null
+    }
+   ],
    "funding_ru": null,
    "entry_requirements_ru": "Окончание 법학전문대학원.",
    "pass_rate": null,
-   "upcoming_changes_ru": null,
-   "source_url": "https://moj.go.kr/bbs/moj/135/611023/artclView.do",
+   "upcoming_changes_ru": "Экзамен — ориентировочно 2027-01-12 — 2027-01-16; результаты — около 2027-04-23 (вторичный источник).",
+   "source_url": "https://www.moj.go.kr/bbs/moj/135/612734/artclView.do",
    "secondary_urls": [
+    "https://www.moj.go.kr/bbs/moj/135/612473/artclView.do",
     "https://www.moj.go.kr/bbs/moj/135/610023/artclView.do",
-    "https://moj.go.kr/bbs/moj/135/610025/artclView.do"
+    "https://moj.go.kr/bbs/moj/135/611023/artclView.do",
+    "https://www.yugacrew.com/crewletter/bar-exam-schedule-subjects-pass-rate"
    ],
    "verification": "первоисточник",
    "unverified_fields": [
-    "entry_requirements_ru"
+    "entry_requirements_ru",
+    "exam_dates",
+    "costs",
+    "curriculum_ru",
+    "upcoming_changes_ru"
    ],
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-04",
    "zone": "AS"
   },
   "KZ-COLLEGIA-STAZHIROVKA": {
@@ -4086,7 +4190,12 @@
     {
      "start": null,
      "application_deadline": "2026-12-15",
-     "note_ru": "Поток март 2027: регистрация через портал BA до вторника 2026-12-15 включительно (сообщение NOvA от 2026-10-09, изм. 2026-10-13); до начала обучения стажёр должен быть приведён к присяге. На 2026-11-27 новых сообщений NOvA о BA не найдено."
+     "note_ru": "Поток март 2027 (точная дата начала не указана): регистрация через портал BA до вторника 2026-12-15 включительно; регистрация возможна после согласия местной коллегии (lokale orde), NOvA передаёт её в Uitvoeringsorganisatie; до начала обучения стажёр должен быть приведён к присяге. Страница регистрации обновлена 2026-12-02."
+    },
+    {
+     "start": null,
+     "application_deadline": "2027-06-30",
+     "note_ru": "Поток сентябрь 2027: регистрация «tot en met 30 juni» (год на странице не указан явно — вывод)."
     }
    ],
    "exam_dates": [],
@@ -4095,24 +4204,26 @@
      "amount": 14255,
      "currency": "EUR",
      "item_ru": "плата за обучение и экзамены (без НДС)",
-     "period_ru": "за всю программу, двумя платежами (начало 1-го и 2-го года)",
-     "valid_from": "2026-09-01"
+     "period_ru": "за всю программу, двумя счетами (вскоре после начала 1-го и 2-го года); указана для потока март 2027",
+     "valid_from": null
     }
    ],
    "funding_ru": "Счёт за обучение выставляется двумя частями (начало 1-го и 2-го года). По решению Hoge Raad от 2025-09-26 расходы на Beroepsopleiding Advocaten несёт работодатель; оговорка о возмещении стажёром расходов на обучение (studiekostenbeding) недействительна; obiter — расходы на обязательные учебные баллы также несёт работодатель (сообщение NOvA от 2025-09-30). Для социальной адвокатуры — субсидия через Raad voor Rechtsbijstand.",
    "entry_requirements_ru": "Стажёр должен быть приведён к присяге (beëdigd) до начала обучения; информацию о регистрации даёт местная коллегия (lokale orde).",
    "pass_rate": null,
    "upcoming_changes_ru": null,
-   "source_url": "https://www.advocatenorde.nl/nieuws/aanmelden-voor-beroepsopleiding-advocaten-cohort-maart-2027",
+   "source_url": "https://www.advocatenorde.nl/advocaat-opleiding/hoe-word-ik-advocaat/aanmelden-beroepsopleiding-advocaten",
    "secondary_urls": [
-    "https://zoek.officielebekendmakingen.nl/stcrt-2026-14789.pdf",
+    "https://www.advocatenorde.nl/nieuws/aanmelden-voor-beroepsopleiding-advocaten-cohort-maart-2027",
     "https://www.advocatenorde.nl/nieuws/wijzigingen-regelgeving-en-curriculum-beroepsopleiding-advocaten-1-juli-2026",
     "https://www.njb.nl/nieuws/hoge-raad-kantoor-moet-kosten-beroepsopleiding-advocaat-stagiaire-betalen/",
     "https://www.advocatenorde.nl/nieuws/kosten-beroepsopleiding-advocaat-stagiairs-voor-rekening-van-advocatenkantoren"
    ],
    "verification": "первоисточник",
-   "unverified_fields": [],
-   "checked_at": "2026-11-27",
+   "unverified_fields": [
+    "curriculum_ru"
+   ],
+   "checked_at": "2026-12-04",
    "zone": "EU"
   },
   "NZ-COLNZ-PROFS": {
@@ -4395,7 +4506,7 @@
    "provider_type": "адвокатская_палата",
    "program_name_original": "Квалификационный экзамен на присвоение статуса адвоката",
    "program_name_ru": "Квалификационный экзамен на присвоение статуса адвоката",
-   "curriculum_ru": "Компьютерное тестирование и устное собеседование по экзаменационным билетам (ст. 11 63-ФЗ). Перечень тестовых заданий, перечень вопросов для билетов и тренажёр для тестирования размещены на сайте ФПА в разделе «Претендентам на статус адвоката». По сообщению «Адвокатской газеты», новые редакции перечней действуют с 1 сентября 2025 г. (тесты) и с 1 октября 2025 г. (вопросы билетов), в устной части увеличена доля цивилистических процессуальных вопросов.",
+   "curriculum_ru": "Компьютерное тестирование и устное собеседование по экзаменационным билетам (ст. 11 63-ФЗ). Перечень тестовых заданий, перечень вопросов для билетов и тренажёр размещены на сайте ФПА в разделе для претендентов. Действующие редакции: тестовые задания — с 1 сентября 2025 г.; перечень вопросов для экзаменационных билетов — решение Совета ФПА РФ от 21.08.2025 (протокол № 5), с 1 октября 2025 г. Тестовые задания приведены в соответствие с изменениями КПЭА; вопросы устной части скорректированы. Увеличение доли вопросов по гражданскому, арбитражному и административному процессу, по «Адвокатской газете», лишь обсуждалось и как принятое решение не подтверждено.",
    "format": "очно",
    "language": "ru",
    "duration_ru": null,
@@ -4404,21 +4515,22 @@
    "exam_dates": [],
    "costs": [],
    "funding_ru": null,
-   "entry_requirements_ru": "Высшее юридическое образование по аккредитованной программе («Юриспруденция»/«Правоведение»: специалитет; магистратура при дипломе бакалавра по «Юриспруденции», «Правоведению» или «Обеспечению законности и правопорядка»; квалификация «юрист») либо учёная степень по юридической специальности; требования к виду образования (84-ФЗ от 22.04.2024) не распространяются на получивших образование или заключивших договор стажёра до 1 июля 2024 г. Стаж по юридической специальности не менее 2 лет (для впервые полученного высшего образования — с момента его получения) либо стажировка в адвокатском образовании. Не допускаются недееспособные/ограниченно дееспособные и лица с непогашенной судимостью за умышленное преступление. Заявление подаётся в квалкомиссию палаты субъекта по месту регистрации (не менее года до обращения; иначе — согласование места сдачи Советом ФПА РФ; Москва и Московская область, СПб и Ленинградская область, Севастополь и Крым — взаимозаменяемы). Кандидаты/доктора юридических наук со званием «Заслуженный юрист РФ» освобождаются от экзамена.",
+   "entry_requirements_ru": "Высшее юридическое образование по аккредитованной программе («Юриспруденция»/«Правоведение»: специалитет; магистратура при дипломе бакалавра по «Юриспруденции», «Правоведению» или «Обеспечению законности и правопорядка»; квалификация «юрист») либо учёная степень по юридической специальности; требования к виду образования (84-ФЗ от 22.04.2024) не распространяются на получивших образование или заключивших договор стажёра до 1 июля 2024 г. Стаж по юридической специальности не менее 2 лет (для впервые полученного высшего образования — с момента его получения) либо стажировка в адвокатском образовании. Не допускаются недееспособные/ограниченно дееспособные и лица с непогашенной судимостью за умышленное преступление. Заявление подаётся в квалкомиссию палаты субъекта по месту регистрации (не менее года до обращения; иначе — согласование места сдачи Советом ФПА РФ; Москва и Московская область, СПб и Ленинградская область, Севастополь и Крым — взаимозаменяемы). Кандидаты/доктора юридических наук со званием «Заслуженный юрист РФ» освобождаются от экзамена. Исчисление стажа: по Разъяснению КЭС ФПА РФ (новая редакция утверждена Советом ФПА 23.10.2025, по данным «Адвокатской газеты») для лиц, у которых юридическое образование не первое высшее, засчитывается работа в должностях п. 4 ст. 9 63-ФЗ (в т. ч. помощником адвоката) и до получения юридического образования; деятельность ИП и самозанятых может засчитываться при доказательстве не менее двух лет работы в области права.",
    "pass_rate": null,
    "upcoming_changes_ru": "Законопроект Минюста России о профессионализации судебного представительства на основе адвокатуры (общее правило о статусе адвоката у судебных представителей, переходный период). По материалам «Адвокатской газеты» — обсуждение в 2025 г.; внесение в Госдуму и статус на ноябрь 2026 г. в этом запуске не подтверждены.",
    "source_url": "https://fparf.ru/education/learning/",
    "secondary_urls": [
     "https://pravo.gov.ru/proxy/ips/?docbody=&nd=102076346",
     "https://www.advgazeta.ru/novosti/sovet-fpa-utverdil-v-novoy-redaktsii-perechni-testovykh-zadaniy-i-voprosov-kvalifikatsionnogo-ekzamena-na-status-advokata/",
-    "https://www.advgazeta.ru/novosti/v-dume-obsudili-professionalizatsiyu-sudebnogo-predstavitelstva-na-baze-advokatury/"
+    "https://www.advgazeta.ru/novosti/v-dume-obsudili-professionalizatsiyu-sudebnogo-predstavitelstva-na-baze-advokatury/",
+    "https://www.advgazeta.ru/novosti/kes-poyasnila-nyuansy-ischisleniya-stazha-yuridicheskoy-raboty-neobkhodimogo-dlya-priobreteniya-stat/"
    ],
    "verification": "первоисточник",
    "unverified_fields": [
     "upcoming_changes_ru",
-    "curriculum_ru"
+    "entry_requirements_ru"
    ],
-   "checked_at": "2026-11-13",
+   "checked_at": "2026-12-04",
    "zone": "RU"
   },
   "RU-MO-APMO-KVALEKZAMEN": {
@@ -4468,7 +4580,7 @@
      "valid_from": null
     }
    ],
-   "funding_ru": "Оплачивает претендент. Целевой взнос 15 000 руб. (невозвратный, с 01.01.2026) перечисляется безналично не позднее двух рабочих дней до даты компьютерного тестирования; подтверждение оплаты направляется в палату по e-mail.",
+   "funding_ru": "Оплачивает претендент. Целевой взнос 15 000 руб. (невозвратный, с 01.01.2026, решения XXV ежегодной конференции АПМО) перечисляется безналично или по QR-коду не позднее двух рабочих дней до даты компьютерного тестирования; подтверждение оплаты направляется в палату по e-mail. Конкретные даты экзаменов на странице не публикуются; суммы на 2027 г. при проверке 04.12.2026 не опубликованы.",
    "entry_requirements_ru": "Постоянная регистрация в Москве или Московской области (временная — только с решением Совета ФПА о согласовании места сдачи). Порядок: регистрационные данные по e-mail в палату — логин/пароль КИС АР (действуют 30 дней) — заполнение профиля и загрузка сканов в КИС АР (cisar-exam.fparf.ru), верификация — «Процедура» (подписанные анкета, заявление, фото) — решение квалкомиссии о допуске. Документы: заявление, анкета, диплом, трудовая книжка или иной документ о стаже, паспорт, фото, СНИЛС, ИНН, справка о судимости/уголовном преследовании, справки ПНД/НД, сведения о дееспособности. Стажёры и помощники дополнительно — характеристика и сведения о страховых взносах. Оригиналы или нотариальные копии — в кадровую службу в день компьютерного тестирования.",
    "pass_rate": null,
    "upcoming_changes_ru": null,
@@ -4478,7 +4590,7 @@
    ],
    "verification": "первоисточник",
    "unverified_fields": [],
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-04",
    "zone": "RU"
   },
   "RU-MSK-APM-KVALEKZAMEN": {
@@ -4514,7 +4626,7 @@
      "valid_from": "2026-01-01"
     }
    ],
-   "funding_ru": "Оплачивает претендент. На странице палаты при проверке 27.11.2026 указан целевой взнос 25 000 руб. на период с 01.01.2026 по 31.12.2026 (решение ежегодной конференции АП г. Москвы) и отчисления за первый месяц членства 86 820 руб. с 01.01.2026. Размер взноса на 2027 г. не опубликован.",
+   "funding_ru": "Оплачивает претендент. На странице палаты при проверке 04.12.2026 указан целевой взнос 25 000 руб. на период с 01.01.2026 по 31.12.2026 (решения Двадцать третьей ежегодной конференции АП г. Москвы) и отчисления за первый месяц членства 86 820 руб. с 01.01.2026. Размер взноса на 2027 г. не опубликован; даты экзаменов и приёма документов на странице не публикуются.",
    "entry_requirements_ru": "Регистрация по месту жительства в Москве или Московской области (если постоянная регистрация менее года — нужно решение Совета ФПА РФ о согласовании места сдачи, без него к экзамену не допускают). Документы (кроме анкеты, фотографий и заявления о дееспособности) сначала направляются в PDF по e-mail в отдел кадров палаты; анкета — в формате Word. После проверки претендент получает инструкцию, логин и пароль для регистрации в КИС АР, затем очно передаёт подлинники и копии в согласованный по телефону день. Документы действительны не более 30 календарных дней с даты выдачи/заверения; принимается только полный пакет.",
    "pass_rate": null,
    "upcoming_changes_ru": null,
@@ -4522,7 +4634,7 @@
    "secondary_urls": [],
    "verification": "первоисточник",
    "unverified_fields": [],
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-04",
    "zone": "RU"
   },
   "RU-SPB-APSPB-KVALEKZAMEN": {
@@ -4535,7 +4647,7 @@
    "provider_type": "адвокатская_палата",
    "program_name_original": "Квалификационный экзамен на приобретение статуса адвоката (АП СПб)",
    "program_name_ru": "Квалификационный экзамен в АП Санкт-Петербурга",
-   "curriculum_ru": "Две части: письменное тестирование с применением компьютерной техники через КИС АР и устное собеседование по экзаменационным билетам (вопросы утверждает ФПА РФ). Экзамен проводится по плану работы квалкомиссии 4–6 раз в год.",
+   "curriculum_ru": "Две части: письменное тестирование с применением компьютерной техники через КИС АР и устное собеседование по экзаменационным билетам (вопросы утверждает ФПА РФ). По «Общей информации для претендентов» экзамен проводится по плану работы квалкомиссии 4–6 раз в год. На обе части — с документом, удостоверяющим личность.",
    "format": "очно",
    "language": "ru",
    "duration_ru": "сессия декабря 2026 г.: тестирование 3 декабря, устное собеседование 9 и 11 декабря; сессия марта 2027 г.: тестирование 4 марта, устное собеседование 10 и 12 марта",
@@ -4544,12 +4656,12 @@
     {
      "start": null,
      "application_deadline": "2026-10-21",
-     "note_ru": "Сессия декабря 2026 г.: запись на приём документов 5 и 6 октября 2026 г. (11:00–14:00) по телефону секретаря комиссии; приём документов 19 и 21 октября 2026 г. по предварительной записи. Приём завершён."
+     "note_ru": "Сессия декабря 2026 г.: запись на приём документов 5 и 6 октября (11:00–14:00) по телефону секретаря комиссии; приём документов 19 и 21 октября по предварительной записи (Казанская ул., 7, офис 10). Приём завершён."
     },
     {
      "start": null,
      "application_deadline": "2027-01-25",
-     "note_ru": "Сессия марта 2027 г.: запись на приём документов 11 и 12 января 2027 г. (11:00–14:00) по телефону секретаря комиссии; приём документов 18 и 25 января 2027 г. по предварительной записи (Казанская ул., 7, офис 10). Расписание опубликовано на странице «Претендентам» между 20 и 27 ноября 2026 г."
+     "note_ru": "Сессия марта 2027 г.: запись на приём документов 11 и 12 января 2027 г. (11:00–14:00) по телефону секретаря комиссии; приём документов 18 и 25 января 2027 г. по предварительной записи (Казанская ул., 7, офис 10). Расписание повторно сверено с файлом на странице «Претендентам» 04.12.2026."
     }
    ],
    "exam_dates": [
@@ -4594,7 +4706,7 @@
      "valid_from": "2026-07-01"
     }
    ],
-   "funding_ru": "Оплачивает претендент/новый адвокат. Целевой взнос за сдачу экзамена в опубликованных документах палаты (общая информация, условия подачи, решения конференции 22.05.2026) не найден. Отчисления за первый месяц установлены конференцией АП СПб 22.05.2026; рассрочка — только по решению Совета.",
+   "funding_ru": "Оплачивает претендент/новый адвокат. Целевой взнос за сдачу экзамена в опубликованных документах палаты (общая информация, условия подачи, решения конференции 22.05.2026) не найден. Отчисления за первый месяц членства установлены конференцией АП СПб 22.05.2026 с 01.07.2026 (п. 7 решений): 50 000 руб. для прошедших стажировку в качестве стажёра адвоката, 200 000 руб. для иных претендентов; вносятся в течение месяца со дня приёма в члены палаты; рассрочка — только по решению Совета АП СПб по личному заявлению; невнесение — основание для дисциплинарной ответственности.",
    "entry_requirements_ru": "Соответствие требованиям 63-ФЗ. Заявление в квалкомиссию на бумаге (лично, через представителя, в исключительных случаях — почтой), два комплекта документов: заявление, анкета, копия паспорта, диплом/учёная степень, сведения о трудовой деятельности или трудовая книжка, документ о постановке на налоговый учёт в субъекте, страховое свидетельство, согласие на обработку персональных данных, 5 фото 4×3, справки ПНД/НД, справка о судимости, заявление об отсутствии решения о недееспособности; для стажёра/помощника — трудовой договор и решение Комиссии Совета АП СПб о допуске стажёров к экзамену. Без постоянной регистрации в СПб или при регистрации менее года — согласование места сдачи Советом ФПА. Затем доступ в личный кабинет КИС АР и заполнение электронных форм.",
    "pass_rate": null,
    "upcoming_changes_ru": null,
@@ -4608,7 +4720,7 @@
    ],
    "verification": "первоисточник",
    "unverified_fields": [],
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-04",
    "zone": "RU"
   },
   "RU-SPB-INSTADV-KURS-KVALEKZ": {
@@ -4621,16 +4733,16 @@
    "provider_type": "частный_провайдер",
    "program_name_original": "Курс подготовки к адвокатскому экзамену «Школа адвокатуры»",
    "program_name_ru": "Онлайн-курс подготовки к квалификационному экзамену",
-   "curriculum_ru": "Охватывает вопросы из перечня тестовых заданий и вопросов квалификационного экзамена, утверждённого Советом ФПА РФ, с разбором вопросов устного экзамена (уголовное право и процесс; гражданское и конституционное право; семейное и наследственное право; адвокатура; арбитражный и гражданский процесс; трудовое, налоговое право, административный процесс). Объём в академических часах на странице курса при проверке 27.11.2026 не указан; в расписании потока 15 занятий по 2 пары.",
+   "curriculum_ru": "Охватывает все вопросы из перечня, утверждённого Советом ФПА РФ; устные вопросы разбираются с акцентом на практику адвокатской деятельности. Объём в академических часах на странице курса при проверке 04.12.2026 не указан; в расписании потока февраля–марта 2027 г. 15 занятий по 2 пары.",
    "format": "онлайн",
    "language": "ru",
-   "duration_ru": "10 ноября — 2 декабря 2026 г.; по будням с 17:00 до 20:00 (мск), по субботам с 11:00 до 14:00 (мск), платформа Zoom",
+   "duration_ru": "9 февраля — 6 марта 2027 г.; по будням с 17:00, по субботам с 11:00 (мск), платформа Zoom; запись доступна 180 дней после окончания курса",
    "duration_months": 1,
    "intakes": [
     {
-     "start": "2026-11-10",
+     "start": "2027-02-09",
      "application_deadline": null,
-     "note_ru": "Текущий поток 10 ноября — 2 декабря 2026 г. Курс проводится четыре раза в год: в феврале, мае, августе и ноябре; даты и цены потока февраля 2027 г. на странице при проверке 27.11.2026 не объявлены."
+     "note_ru": "Поток 9 февраля — 6 марта 2027 г. (занятия 9–11, 13, 16–18, 20, 24, 25, 27 февраля, 2–4, 6 марта). Курс проводится четыре раза в год: в феврале, мае, августе и ноябре. Поток 10 ноября — 2 декабря 2026 г. завершён."
     }
    ],
    "exam_dates": [],
@@ -4638,23 +4750,23 @@
     {
      "amount": 35900,
      "currency": "RUB",
-     "item_ru": "обучение (при оплате до 19.10.2026 включительно)",
+     "item_ru": "обучение (при оплате до 20.01.2027 включительно)",
      "period_ru": "за курс",
      "valid_from": null
     },
     {
      "amount": 39900,
      "currency": "RUB",
-     "item_ru": "обучение (при оплате 20–31.10.2026)",
+     "item_ru": "обучение (при оплате 21–31.01.2027)",
      "period_ru": "за курс",
-     "valid_from": "2026-10-20"
+     "valid_from": "2027-01-21"
     },
     {
      "amount": 44900,
      "currency": "RUB",
-     "item_ru": "обучение (при оплате с 01.11.2026)",
+     "item_ru": "обучение (при оплате с 01.02.2027)",
      "period_ru": "за курс",
-     "valid_from": "2026-11-01"
+     "valid_from": "2027-02-01"
     }
    ],
    "funding_ru": "Платный курс, оплачивает слушатель. Стоимость можно заявить к социальному налоговому вычету по НДФЛ (документы высылает институт). Запись на курс не заменяет подачу документов в адвокатскую палату.",
@@ -4662,14 +4774,12 @@
    "pass_rate": null,
    "upcoming_changes_ru": null,
    "source_url": "https://legalstudy.ru/catalog/kurs-podgotovki-k-advokatskomu-ekzamenu-shkola-advokatury/",
-   "secondary_urls": [
-    "https://www.advgazeta.ru/obiavleniya/sobytiya/shkola-advokatury-11-2026/"
-   ],
+   "secondary_urls": [],
    "verification": "первоисточник",
    "unverified_fields": [
     "curriculum_ru"
    ],
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-04",
    "zone": "RU"
   },
   "SG-SILE-FPE": {
@@ -4730,7 +4840,7 @@
     {
      "start": "2027-01-11",
      "application_deadline": "2026-09-30",
-     "note_ru": "Сессия 1 2027 г. (Application Guide, по состоянию на 2026-09-01): онлайн-заявки и оплата 2026-09-01 — 2026-09-30 (17:00); условное зачисление (conditional candidature) 2026-12-09; информация о курсе 2027-01-04; необязательный курс 2027-01-11 — 2027-03-09; отзыв кандидатуры и представление документов — до 2027-02-26; онбординг e-exams 2027-02-15 — 2027-04-09; e-acknowledgment уведомлений 2027-03-05. Сессия 2 2027 г.: приём откроется в апреле 2027, курс июль — сентябрь 2027, экзамены — октябрь 2027 (страница Part A, обновлена 2026-11-05). На странице Part A указаны расхождения: в обзоре курс «январь — конец апреля», в таблице дат — январь — март."
+     "note_ru": "Сессия 1 2027 г. (Application Guide, по состоянию на 2026-09-01, перепроверено 2026-12-04): онлайн-заявки и оплата 2026-09-01 — 2026-09-30 (17:00; приём закрыт); условное зачисление (conditional candidature) 2026-12-09; информация о курсе 2027-01-04; необязательный курс 2027-01-11 — 2027-03-09; отзыв кандидатуры и представление документов — до 2027-02-26; онбординг e-exams 2027-02-15 — 2027-04-09; e-acknowledgment уведомлений 2027-03-05. Сессия 2 2027 г.: приём ожидается в апреле 2027, курс июль — сентябрь, экзамены — октябрь (страница Part A, обновлена 2026-11-05; даты «indicative and subject to change»)."
     }
    ],
    "exam_dates": [
@@ -4774,16 +4884,16 @@
    "funding_ru": "Платит претендент; граждане Сингапура 25+ могут использовать SkillsFuture Credits (окно заявки 2026-11-13 — 2027-01-11, поздние заявки не принимаются), а также средства PSEA для возмещения сборов (2027-01-11 — 2027-01-31).",
    "entry_requirements_ru": "Гражданин или PR Сингапура; одобренный диплом юриста зарубежного scheduled university; не ниже lower second-class honours или в верхних 70% выпуска (QP Rules).",
    "pass_rate": null,
-   "upcoming_changes_ru": "2026-11-04 SILE начал 2-й пересмотр списка зарубежных scheduled universities (рекомендации — Минюсту); действующий список применяется до формального изменения, без обратной силы. 2026-11-24 SILE опубликовал список отличившихся по экзаменам Part A сессии 2 2026 г. (без статистики сдачи). Ближайшие даты сессии 1 2027 г.: условное зачисление 2026-12-09, окно SkillsFuture Credits до 2027-01-11, начало курса 2027-01-11. Сборы «могут меняться и подлежат пересмотру».",
+   "upcoming_changes_ru": "Пересмотр списка зарубежных scheduled universities (начат 2026-11-04) продолжается; новых уведомлений SILE за 2026-11-27 — 2026-12-04 не найдено. Ближайшие даты сессии 1 2027 г.: условное зачисление 2026-12-09, окно SkillsFuture Credits до 2027-01-11, начало курса 2027-01-11, PSEA 2027-01-11 — 2027-01-31. Сборы «subject to review».",
    "source_url": "https://www.sile.edu.sg/the-singapore-bar-admission/part-a/",
    "secondary_urls": [
     "https://www.sile.edu.sg/wp-content/uploads/2026/08/2027_S1_Part_A_Application_Guide.pdf",
     "https://www.sile.edu.sg/review-of-overseas-scheduled-universities/",
-    "https://www.sile.edu.sg/2026-part-a-session-2-bar-examinations-commendation-and-prize-award-list/"
+    "https://www.sile.edu.sg/"
    ],
    "verification": "первоисточник",
    "unverified_fields": [],
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-04",
    "zone": "AS"
   },
   "SG-SILE-PARTB": {
@@ -5255,7 +5365,13 @@
      "date": "2027-02-23",
      "date_end": "2027-02-24",
      "booking_deadline": "2026-11-30",
-     "note_ru": "дата рассчитана по правилу «последние вторник и среда февраля» (на странице не указана); подача без доплаты — до 15.09 (впервые) / 01.11 (ранее регистрировавшиеся), окончательный срок и срок форм особых условий (NTA) — 30.11 (в ближайшие 60 дней); график сборов действует с 01.01.2026"
+     "note_ru": "дата рассчитана по правилу «последние вторник и среда февраля» (конкретная дата на сайте Board не указана); окончательный срок подачи и срок форм особых условий (NTA) — 30.11.2026 (истёк); места рассадки публикуются примерно за две недели"
+    },
+    {
+     "date": "2027-07-27",
+     "date_end": "2027-07-28",
+     "booking_deadline": "2027-04-30",
+     "note_ru": "дата рассчитана по правилу «последние вторник и среда июля»; подача без доплаты — до 15.02.2027, окончательный срок и формы NTA — 30.04.2027"
     }
    ],
    "costs": [
@@ -5293,22 +5409,49 @@
      "item_ru": "заявка для ранее регистрировавшихся и оплачивавших экзамен Иллинойса — 2–30 ноября",
      "period_ru": "за попытку",
      "valid_from": "2026-01-01"
+    },
+    {
+     "amount": 1200,
+     "currency": "USD",
+     "item_ru": "заявка на июльский экзамен, ранее не регистрировавшиеся — до 15 февраля",
+     "period_ru": "за попытку",
+     "valid_from": "2026-01-01"
+    },
+    {
+     "amount": 1475,
+     "currency": "USD",
+     "item_ru": "заявка на июльский экзамен, ранее не регистрировавшиеся — 16 февраля – 1 апреля",
+     "period_ru": "за попытку",
+     "valid_from": "2026-01-01"
+    },
+    {
+     "amount": 1875,
+     "currency": "USD",
+     "item_ru": "заявка на июльский экзамен, ранее не регистрировавшиеся — 2–30 апреля",
+     "period_ru": "за попытку",
+     "valid_from": "2026-01-01"
+    },
+    {
+     "amount": 650,
+     "currency": "USD",
+     "item_ru": "заявка на июльский экзамен для ранее регистрировавшихся и оплачивавших — до 30 апреля",
+     "period_ru": "за попытку",
+     "valid_from": "2026-01-01"
     }
    ],
-   "funding_ru": "Оплачивает претендент.",
+   "funding_ru": "Оплачивает претендент; сборы невозвратные и непереносимые (Rule 706(j)); оплата картой (с сервисным сбором), кассовым/сертифицированным чеком или денежным переводом в USD.",
    "entry_requirements_ru": null,
    "pass_rate": null,
-   "upcoming_changes_ru": "Переход на новый экзамен (NextGen) в 2028 году (решение Верховного суда Иллинойса от 29.05.2024).",
+   "upcoming_changes_ru": "Иллинойс впервые проведёт NextGen UBE в феврале 2028 года; с июля 2026 года принимает перенесённые баллы NextGen UBE, проходной балл — 620 (объявление Верховного суда Иллинойса от 29.07.2026).",
    "source_url": "https://www.ilbaradmissions.org/appinfo.action?id=1",
    "secondary_urls": [
-    "https://www.ilbaradmissions.org/5-29-2024-Release"
+    "https://www.illinoiscourts.gov/News/1761/Illinois-Supreme-Court-announces-passing-score-requirement-for-NextGen-Uniform-Bar-Examination/news-detail/"
    ],
    "verification": "первоисточник",
    "unverified_fields": [
-    "exam_dates",
-    "upcoming_changes_ru"
+    "exam_dates"
    ],
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-04",
    "zone": "NA"
   },
   "US-NCBE-MPRE": {
@@ -5321,10 +5464,10 @@
    "provider_type": "экзаменационный_орган",
    "program_name_original": "Multistate Professional Responsibility Examination (MPRE)",
    "program_name_ru": "Экзамен по профессиональной ответственности (MPRE)",
-   "curriculum_ru": "Правила профессиональной ответственности юриста.",
+   "curriculum_ru": "Правила профессиональной ответственности юриста; 60 вопросов с выбором ответа (50 оцениваемых, 10 пробных), 2 часа; шкала 50–150, проходной балл устанавливает каждая юрисдикция.",
    "format": "очно",
    "language": "en",
-   "duration_ru": null,
+   "duration_ru": "2 часа",
    "duration_months": null,
    "intakes": [],
    "exam_dates": [
@@ -5332,33 +5475,33 @@
      "date": "2027-03-23",
      "date_end": "2027-03-24",
      "booking_deadline": "2027-01-21",
-     "note_ru": "регистрация открыта; срок 21.01.2027 — в ближайшие 60 дней; новые регистрации после срока не принимаются"
+     "note_ru": "23 или 24 марта 2027; регистрация открыта, срок 21.01.2027 — в ближайшие 60 дней"
     },
     {
      "date": "2027-08-18",
      "date_end": "2027-08-19",
      "booking_deadline": "2027-06-17",
-     "note_ru": null
+     "note_ru": "18 или 19 августа 2027; регистрация ещё не открыта («откроется позже в этом году»)"
     },
     {
      "date": "2027-11-04",
      "date_end": "2027-11-05",
      "booking_deadline": "2027-09-21",
-     "note_ru": null
+     "note_ru": "4 или 5 ноября 2027; регистрация ещё не открыта"
     }
    ],
    "costs": [
     {
      "amount": 185,
      "currency": "USD",
-     "item_ru": "сбор за экзамен (оплата Pearson картой)",
+     "item_ru": "сбор за экзамен (оплата картой)",
      "period_ru": "за попытку, все администрации 2026 и 2027 годов",
      "valid_from": null
     },
     {
      "amount": 30,
      "currency": "USD",
-     "item_ru": "отчёт о баллах MPRE",
+     "item_ru": "дополнительный отчёт о баллах MPRE",
      "period_ru": "за отчёт",
      "valid_from": null
     }
@@ -5366,16 +5509,17 @@
    "funding_ru": "Оплачивает претендент.",
    "entry_requirements_ru": null,
    "pass_rate": null,
-   "upcoming_changes_ru": null,
+   "upcoming_changes_ru": "Регистрация на августовскую и ноябрьскую администрации 2027 года ещё не открыта (по постеру NCBE — с 15.12.2026).",
    "source_url": "https://www.ncbex.org/exams/mpre",
    "secondary_urls": [
-    "https://help2.ncbex.org/hc/en-us/articles/40203119772187-MPRE-Fees"
+    "https://www.ncbex.org/exams/mpre/registering-mpre"
    ],
    "verification": "первоисточник",
    "unverified_fields": [
-    "costs"
+    "costs",
+    "upcoming_changes_ru"
    ],
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-04",
    "zone": "NA"
   },
   "US-NCBE-NEXTGEN-UBE": {
@@ -5462,37 +5606,37 @@
      "date": "2027-02-23",
      "date_end": "2027-02-24",
      "booking_deadline": "2026-10-31",
-     "note_ru": "период подачи 1–31 октября 2026, без продления; особые условия — до 31.10"
+     "note_ru": "период подачи 1–31 октября 2026 (истёк, без продления); особые условия — до 31.10.2026"
     },
     {
      "date": "2026-12-17",
      "date_end": null,
      "booking_deadline": "2026-11-17",
-     "note_ru": "NYLE, 12:00 ET; регистрация закрылась 17.11.2026 (23:59 ET); особые условия — до 18.09.2026"
+     "note_ru": "NYLE, 12:00 ET (в ближайшие 60 дней); регистрация и окончание New York Law Course — до 17.11.2026 23:59 ET (истёк); особые условия — до 18.09.2026"
     },
     {
      "date": "2027-04-15",
      "date_end": null,
      "booking_deadline": "2027-03-01",
-     "note_ru": "NYLE, 12:00 ET; новые заявки на особые условия — до 15.01.2027 (в ближайшие 60 дней)"
+     "note_ru": "NYLE, 12:00 ET; регистрация — до 01.03.2027 23:59 ET; особые условия — до 15.01.2027 (в ближайшие 60 дней)"
     },
     {
      "date": "2027-07-27",
      "date_end": "2027-07-28",
      "booking_deadline": "2027-03-31",
-     "note_ru": "UBE июль 2027; период подачи 1–31 марта 2027"
+     "note_ru": "UBE июль 2027; период подачи 1–31 марта 2027; особые условия — до 31.03.2027"
     },
     {
      "date": "2027-09-23",
      "date_end": null,
      "booking_deadline": "2027-08-09",
-     "note_ru": "NYLE"
+     "note_ru": "NYLE, 12:00 ET; особые условия — до 25.06.2027"
     },
     {
      "date": "2027-12-16",
      "date_end": null,
      "booking_deadline": "2027-11-01",
-     "note_ru": "NYLE"
+     "note_ru": "NYLE, 12:00 ET; особые условия — до 17.09.2027"
     }
    ],
    "costs": [
@@ -5518,14 +5662,14 @@
      "valid_from": null
     },
     {
-     "amount": 29,
+     "amount": 25,
      "currency": "USD",
-     "item_ru": "сбор за NYLE (оплата Examsoft)",
-     "period_ru": "за попытку",
+     "item_ru": "транскрипт балла UBE (взимает NCBE)",
+     "period_ru": "за транскрипт",
      "valid_from": null
     }
    ],
-   "funding_ru": "Оплачивает претендент; сборы не возвращаются, кроме исключительных случаев. Сбор за заявку 250 USD, по Rule 520.6 — 750 USD (невозвратный), технологический сбор ExamSoft 100 USD — по Bar Exam Information Guide (ред. 04.09.2026); сбор за NYLE 29 USD в этом запуске не подтверждён.",
+   "funding_ru": "Оплачивает претендент; сборы не возвращаются, кроме исключительных случаев. Сборы по Bar Exam Information Guide (ред. 04.09.2026): заявка 250 USD (Rule 520.3, 520.4, 520.5, 520.17), 750 USD по Rule 520.6 (невозвратный), технологический сбор ExamSoft 100 USD. Сбор за NYLE в этом запуске не подтверждён.",
    "entry_requirements_ru": "JD школы, одобренной ABA (Rule 520.3), либо иные основания Part 520, в т. ч. Rule 520.6 для иностранного юридического образования (с предварительной оценкой образования Board).",
    "pass_rate": {
     "value_percent": 67,
@@ -5541,9 +5685,10 @@
    ],
    "verification": "первоисточник",
    "unverified_fields": [
-    "costs"
+    "pass_rate",
+    "entry_requirements_ru"
    ],
-   "checked_at": "2026-11-27",
+   "checked_at": "2026-12-04",
    "zone": "NA"
   },
   "US-NY-COA-RULE520_6-LLM": {
